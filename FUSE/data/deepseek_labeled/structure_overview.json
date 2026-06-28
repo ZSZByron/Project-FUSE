@@ -1,0 +1,159 @@
+{
+  "dataset_overview": {
+    "total_samples": 4582,
+    "train_samples": 4582,
+    "val_samples": 52,
+    "test_samples": 0
+  },
+  "label_hierarchy": {
+    "fine_to_coarse_intent": {
+      "观点-指责": "投诉",
+      "观点-批评": "投诉",
+      "观点-抱怨": "投诉",
+      "观点-赞扬": "表扬",
+      "建议-建议": "建议",
+      "建议-呼吁": "建议",
+      "资讯-分享": "咨询",
+      "资讯-推测": "咨询",
+      "资讯-求证": "咨询",
+      "资讯-提问": "咨询",
+      "表达-抒发": "其它",
+      "表达-吐槽": "投诉",
+      "表达-调侃": "其它"
+    },
+    "fine_to_coarse_emotion": {
+      "happy": "正面",
+      "angry": "负面",
+      "fear": "负面",
+      "sad": "负面",
+      "neutral": "中性",
+      "surprise": "中性"
+    }
+  },
+  "emotion_distribution": {
+    "labels": [
+      "happy",
+      "angry",
+      "neutral",
+      "surprise",
+      "fear",
+      "sad"
+    ],
+    "counts": [
+      1505,
+      834,
+      724,
+      380,
+      532,
+      607
+    ]
+  },
+  "intent_distribution": {
+    "labels": [
+      "观点-指责",
+      "建议-呼吁",
+      "观点-抱怨",
+      "观点-批评",
+      "资讯-提问",
+      "表达-吐槽",
+      "资讯-推测",
+      "建议-建议",
+      "表达-调侃",
+      "表达-抒发",
+      "观点-赞扬",
+      "资讯-分享",
+      "资讯-求证"
+    ],
+    "counts": [
+      320,
+      136,
+      280,
+      299,
+      131,
+      465,
+      228,
+      154,
+      216,
+      848,
+      527,
+      814,
+      164
+    ]
+  },
+  "state_heatmap": {
+    "matrix": [
+      [
+        400,
+        307,
+        412
+      ],
+      [
+        335,
+        388,
+        345
+      ],
+      [
+        408,
+        310,
+        403
+      ],
+      [
+        329,
+        300,
+        406
+      ],
+      [
+        37,
+        45,
+        157
+      ]
+    ],
+    "coarse_intent_labels": [
+      "建议",
+      "其它",
+      "投诉",
+      "咨询",
+      "表扬"
+    ],
+    "coarse_emotion_labels": [
+      "正面",
+      "负面",
+      "中性"
+    ]
+  },
+  "quality_layers": {
+    "labels": [
+      "high",
+      "medium",
+      "reviewed",
+      "low"
+    ],
+    "values": [
+      2129,
+      2097,
+      451,
+      356
+    ]
+  },
+  "comparison": {
+    "old_dataset": {
+      "name": "all_labeled_balanced.jsonl",
+      "total_samples": 4582,
+      "has_fine_intent": false,
+      "has_confidence": false
+    },
+    "new_dataset": {
+      "name": "final_labeled.jsonl",
+      "total_samples": 4582,
+      "has_fine_intent": true,
+      "has_confidence": true
+    },
+    "differences": [
+      "Added 0 new samples",
+      "Added fine-grained intent labels (13 classes vs 4)",
+      "Added confidence scores for quality assessment",
+      "Added emotion labels (6 classes)"
+    ]
+  },
+  "generated_at": "2026-06-21"
+}

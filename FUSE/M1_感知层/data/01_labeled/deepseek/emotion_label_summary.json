@@ -1,0 +1,228 @@
+{
+  "total_records": 4582,
+  "source_distribution": {
+    "smp": 4231,
+    "train_augmented": 119,
+    "deepseek": 232
+  },
+  "emotion_distribution": {
+    "angry": 774,
+    "fear": 320,
+    "happy": 1526,
+    "neutral": 955,
+    "sad": 637,
+    "surprise": 370
+  },
+  "valid_emotions": [
+    "angry",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "intent_labels": [
+    "建议-呼吁",
+    "建议-建议",
+    "表达-吐槽",
+    "表达-抒发",
+    "表达-调侃",
+    "观点-批评",
+    "观点-抱怨",
+    "观点-指责",
+    "观点-赞扬",
+    "资讯-分享",
+    "资讯-推测",
+    "资讯-提问",
+    "资讯-求证"
+  ],
+  "intent_x_emotion_matrix": {
+    "emotions": [
+      "angry",
+      "fear",
+      "happy",
+      "neutral",
+      "sad",
+      "surprise"
+    ],
+    "intents": [
+      "建议-呼吁",
+      "建议-建议",
+      "表达-吐槽",
+      "表达-抒发",
+      "表达-调侃",
+      "观点-批评",
+      "观点-抱怨",
+      "观点-指责",
+      "观点-赞扬",
+      "资讯-分享",
+      "资讯-推测",
+      "资讯-提问",
+      "资讯-求证"
+    ],
+    "matrix": [
+      {
+        "intent": "建议-呼吁",
+        "counts": [
+          41,
+          15,
+          99,
+          42,
+          18,
+          2
+        ],
+        "total": 217
+      },
+      {
+        "intent": "建议-建议",
+        "counts": [
+          22,
+          41,
+          166,
+          121,
+          24,
+          5
+        ],
+        "total": 379
+      },
+      {
+        "intent": "表达-吐槽",
+        "counts": [
+          114,
+          11,
+          36,
+          11,
+          30,
+          58
+        ],
+        "total": 260
+      },
+      {
+        "intent": "表达-抒发",
+        "counts": [
+          153,
+          61,
+          189,
+          29,
+          173,
+          23
+        ],
+        "total": 628
+      },
+      {
+        "intent": "表达-调侃",
+        "counts": [
+          15,
+          10,
+          97,
+          25,
+          28,
+          34
+        ],
+        "total": 209
+      },
+      {
+        "intent": "观点-批评",
+        "counts": [
+          68,
+          5,
+          18,
+          4,
+          10,
+          10
+        ],
+        "total": 115
+      },
+      {
+        "intent": "观点-抱怨",
+        "counts": [
+          149,
+          24,
+          49,
+          14,
+          175,
+          10
+        ],
+        "total": 421
+      },
+      {
+        "intent": "观点-指责",
+        "counts": [
+          111,
+          6,
+          4,
+          1,
+          1,
+          1
+        ],
+        "total": 124
+      },
+      {
+        "intent": "观点-赞扬",
+        "counts": [
+          18,
+          15,
+          393,
+          48,
+          19,
+          26
+        ],
+        "total": 519
+      },
+      {
+        "intent": "资讯-分享",
+        "counts": [
+          43,
+          100,
+          430,
+          503,
+          109,
+          146
+        ],
+        "total": 1331
+      },
+      {
+        "intent": "资讯-推测",
+        "counts": [
+          1,
+          6,
+          12,
+          20,
+          6,
+          4
+        ],
+        "total": 49
+      },
+      {
+        "intent": "资讯-提问",
+        "counts": [
+          36,
+          22,
+          23,
+          135,
+          43,
+          31
+        ],
+        "total": 290
+      },
+      {
+        "intent": "资讯-求证",
+        "counts": [
+          3,
+          4,
+          10,
+          2,
+          1,
+          20
+        ],
+        "total": 40
+      }
+    ]
+  },
+  "source_check": {
+    "sum_of_sources": 4582,
+    "expected_total": 4582,
+    "match": true,
+    "has_missing_source": false
+  }
+}

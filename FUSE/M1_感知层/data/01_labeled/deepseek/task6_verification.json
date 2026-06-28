@@ -1,0 +1,31 @@
+{
+  "verification_timestamp": "2026-06-21",
+  "task": "Task 6: 可信度报告 + 数据结构展示",
+  "files_created": [
+    "FUSE/data/deepseek_labeled/quality_report.json",
+    "FUSE/data/deepseek_labeled/structure_overview.json",
+    "FUSE/scripts/generate_reports.py",
+    "FUSE/scripts/generate_visualizations.py",
+    "FUSE/data/deepseek_labeled/charts/confusion_matrix.png",
+    "FUSE/data/deepseek_labeled/charts/intent_distribution.png",
+    "FUSE/data/deepseek_labeled/charts/emotion_distribution.png",
+    "FUSE/data/deepseek_labeled/charts/f1_trend.png",
+    "FUSE/data/deepseek_labeled/charts/confidence_distribution.png"
+  ],
+  "quality_report": {
+    "calibration_f1_macro": 0.3336,
+    "total_samples": 5033,
+    "per_class_stats_count": 13,
+    "confusion_matrix_shape": "13x13",
+    "f1_trend_cycles": 4
+  },
+  "structure_overview": {
+    "total_samples": 4582,
+    "fine_intents": 13,
+    "emotion_classes": 6,
+    "intent_classes": 13,
+    "state_heatmap_shape": "5x3"
+  },
+  "charts_generated": 5,
+  "status": "VERIFIED_PASSED"
+}

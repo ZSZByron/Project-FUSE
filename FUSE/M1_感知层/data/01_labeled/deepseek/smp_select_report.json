@@ -1,0 +1,159 @@
+{
+  "summary": {
+    "current_balanced_v2": 1811,
+    "checkpoint_collected": 1351,
+    "deepseek_annotated": 217,
+    "selected_new": 1360,
+    "combined_total": 3171
+  },
+  "intent_distribution_after": {
+    "资讯-推测": 32,
+    "资讯-求证": 38,
+    "观点-批评": 94,
+    "观点-指责": 119,
+    "表达-调侃": 133,
+    "建议-呼吁": 147,
+    "观点-抱怨": 156,
+    "建议-建议": 178,
+    "资讯-提问": 246,
+    "观点-赞扬": 278,
+    "表达-抒发": 507,
+    "表达-吐槽": 534,
+    "资讯-分享": 709
+  },
+  "emotion_distribution_after": {
+    "fear": 137,
+    "surprise": 213,
+    "sad": 269,
+    "happy": 613,
+    "angry": 840,
+    "neutral": 1099
+  },
+  "joint_matrix_after": {
+    "资讯-推测": {
+      "angry": 0,
+      "fear": 6,
+      "happy": 0,
+      "neutral": 15,
+      "sad": 7,
+      "surprise": 4
+    },
+    "资讯-求证": {
+      "angry": 4,
+      "fear": 4,
+      "happy": 1,
+      "neutral": 7,
+      "sad": 2,
+      "surprise": 20
+    },
+    "观点-批评": {
+      "angry": 53,
+      "fear": 5,
+      "happy": 1,
+      "neutral": 15,
+      "sad": 10,
+      "surprise": 10
+    },
+    "观点-指责": {
+      "angry": 107,
+      "fear": 6,
+      "happy": 2,
+      "neutral": 2,
+      "sad": 1,
+      "surprise": 1
+    },
+    "表达-调侃": {
+      "angry": 8,
+      "fear": 10,
+      "happy": 39,
+      "neutral": 14,
+      "sad": 28,
+      "surprise": 34
+    },
+    "建议-呼吁": {
+      "angry": 36,
+      "fear": 15,
+      "happy": 48,
+      "neutral": 28,
+      "sad": 18,
+      "surprise": 2
+    },
+    "观点-抱怨": {
+      "angry": 42,
+      "fear": 12,
+      "happy": 1,
+      "neutral": 0,
+      "sad": 92,
+      "surprise": 9
+    },
+    "建议-建议": {
+      "angry": 13,
+      "fear": 28,
+      "happy": 50,
+      "neutral": 76,
+      "sad": 8,
+      "surprise": 3
+    },
+    "资讯-提问": {
+      "angry": 28,
+      "fear": 12,
+      "happy": 4,
+      "neutral": 143,
+      "sad": 29,
+      "surprise": 30
+    },
+    "观点-赞扬": {
+      "angry": 9,
+      "fear": 1,
+      "happy": 209,
+      "neutral": 42,
+      "sad": 3,
+      "surprise": 14
+    },
+    "表达-抒发": {
+      "angry": 149,
+      "fear": 24,
+      "happy": 176,
+      "neutral": 106,
+      "sad": 41,
+      "surprise": 11
+    },
+    "表达-吐槽": {
+      "angry": 389,
+      "fear": 11,
+      "happy": 15,
+      "neutral": 36,
+      "sad": 28,
+      "surprise": 55
+    },
+    "资讯-分享": {
+      "angry": 2,
+      "fear": 3,
+      "happy": 67,
+      "neutral": 615,
+      "sad": 2,
+      "surprise": 20
+    }
+  },
+  "zero_cells_after": [
+    {
+      "intent": "资讯-推测",
+      "emotion": "happy"
+    },
+    {
+      "intent": "资讯-推测",
+      "emotion": "angry"
+    },
+    {
+      "intent": "观点-抱怨",
+      "emotion": "neutral"
+    }
+  ],
+  "config": {
+    "target_per_intent": 150,
+    "target_per_emotion": 200,
+    "min_per_cell": 5,
+    "target_per_cell": 10,
+    "candidate_multiplier": 3
+  }
+}

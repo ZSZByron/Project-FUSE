@@ -1,0 +1,74 @@
+# ============================================================
+# .gitignore - 防止敏感信息泄露
+# ============================================================
+
+# ---- 敏感文件（绝对不能提交）----
+.env
+.env.*
+!.env.example
+API.txt
+*.key
+*.pem
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# ---- 测试 / 缓存 ----
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 项目临时文件 ----
+temp_*.py
+temp_*.txt
+logs/
+
+# ---- Sisyphus 工作目录 ----
+.sisyphus/
+.sisyphys/
+.sisyyphus/
+
+# ---- 数据（按需调整）----
+data/raw/
+data/processed/
+
+# ---- 6.28备份：排除大文件 / 历史版本 / 归档 ----
+# 历史归档（151GB checkpoint）
+FUSE/_archive/
+# 模型权重（单个数百MB，超GitHub限制）
+*.pt
+*.bin
+*.safetensors
+# 旧版本/对比版本数据目录
+FUSE/M1_感知层/data/02_balanced_v5/
+FUSE/M1_感知层/data/03_balanced_v6/
+FUSE/M1_感知层/data/04_balanced_v6.1_audit/
+# 备份文件
+*.bak
+*.bak_*
+# 虚拟环境
+FUSE/fuse_env/
+# Git LFS 对象
+.git/lfs/

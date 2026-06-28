@@ -1,0 +1,122 @@
+{
+  "judgment": {
+    "judgment": "PASS",
+    "reason": "Both metrics improved: emo+0.0775, int+0.0155",
+    "old_emo_acc": 0.5581395348837209,
+    "old_int_acc": 0.40310077519379844,
+    "new_emo_acc": 0.6356589147286822,
+    "new_int_acc": 0.4186046511627907,
+    "emo_delta": 0.07751937984496127,
+    "int_delta": 0.015503875968992276,
+    "emo_improved": true,
+    "int_improved": true
+  },
+  "old_metrics": {
+    "emo_acc": 0.5581395348837209,
+    "int_acc": 0.40310077519379844,
+    "total_samples": 129,
+    "emo_correct": 72,
+    "int_correct": 52,
+    "per_emotion_acc": {
+      "angry": 0.5909090909090909,
+      "fear": 0.43478260869565216,
+      "happy": 0.6363636363636364,
+      "neutral": 0.7,
+      "sad": 0.3684210526315789,
+      "surprise": 0.6086956521739131
+    },
+    "per_intent_acc": {
+      "建议-呼吁": 0.0,
+      "建议-建议": 0.3333333333333333,
+      "表达-吐槽": 0.5789473684210527,
+      "表达-抒发": 0.5,
+      "表达-调侃": 0.0,
+      "观点-批评": 0.2857142857142857,
+      "观点-抱怨": 0.0,
+      "观点-指责": 0.5714285714285714,
+      "观点-赞扬": 0.26666666666666666,
+      "资讯-分享": 0.7391304347826086,
+      "资讯-推测": 0.0,
+      "资讯-提问": 0.0,
+      "资讯-求证": 0.3333333333333333
+    }
+  },
+  "new_metrics": {
+    "emo_acc": 0.6356589147286822,
+    "int_acc": 0.4186046511627907,
+    "total_samples": 129,
+    "emo_correct": 82,
+    "int_correct": 54,
+    "per_emotion_acc": {
+      "angry": 0.7727272727272727,
+      "fear": 0.6521739130434783,
+      "happy": 0.7272727272727273,
+      "neutral": 0.7,
+      "sad": 0.47368421052631576,
+      "surprise": 0.4782608695652174
+    },
+    "per_intent_acc": {
+      "建议-呼吁": 0.0,
+      "建议-建议": 0.3333333333333333,
+      "表达-吐槽": 0.47368421052631576,
+      "表达-抒发": 0.5,
+      "表达-调侃": 0.0,
+      "观点-批评": 0.42857142857142855,
+      "观点-抱怨": 0.1111111111111111,
+      "观点-指责": 0.5714285714285714,
+      "观点-赞扬": 0.4,
+      "资讯-分享": 0.7391304347826086,
+      "资讯-推测": 0.0,
+      "资讯-提问": 0.0,
+      "资讯-求证": 0.3333333333333333
+    }
+  },
+  "old_router_counts": {
+    "silent": 104,
+    "direct": 91,
+    "verify_biz": 5
+  },
+  "new_router_counts": {
+    "silent": 86,
+    "direct": 103,
+    "verify_biz": 11
+  },
+  "old_router_total": 200,
+  "new_router_total": 200,
+  "smoke_test_passed": true,
+  "smoke_test_details": [
+    {
+      "test_case": 1,
+      "name": "Clear business complaint (angry + 观点-抱怨)",
+      "text": "你们公司这个产品太烂了，根本用不了！",
+      "route": "direct",
+      "rule_id": 2,
+      "top_emotion": "angry",
+      "top_intent": "观点-指责",
+      "llm_response_prefix": "[Mock LLM Response] 法则已处理，响应已生成。",
+      "passed": true
+    },
+    {
+      "test_case": 2,
+      "name": "Sarcasm candidate (mixed signals)",
+      "text": "哇，你们这服务真是棒极了，让我等了3个小时！",
+      "route": "direct",
+      "rule_id": 9,
+      "top_emotion": "happy",
+      "top_intent": "观点-赞扬",
+      "llm_response_prefix": "[Mock LLM Response] 法则已处理，响应已生成。",
+      "passed": true
+    },
+    {
+      "test_case": 3,
+      "name": "Self-domain expression (happy + 表达-抒发)",
+      "text": "今天天气真好，出去走走心情不错，感觉生活真美好",
+      "route": "direct",
+      "rule_id": 9,
+      "top_emotion": "happy",
+      "top_intent": "观点-赞扬",
+      "llm_response_prefix": "[Mock LLM Response] 法则已处理，响应已生成。",
+      "passed": true
+    }
+  ]
+}

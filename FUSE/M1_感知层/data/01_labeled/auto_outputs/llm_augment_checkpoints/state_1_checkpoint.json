@@ -1,0 +1,1808 @@
+{
+  "state_id": 1,
+  "timestamp": "2026-06-10T13:51:47.915672",
+  "results": [
+    {
+      "smp_id": 41,
+      "text": "详情学校成立于2009年，是市政府十大民生工程之一。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供学校成立的相关信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 134,
+      "text": "得罪几个人，做糟糕几件事，其实没那么可怕。一辈子活得委曲求全，战战兢兢，才最可怕。石家庄·新百广场（商...",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-抱怨",
+      "llm_reasoning": "表达对委曲求全生活的恐惧和不满",
+      "is_target": true
+    },
+    {
+      "smp_id": 145,
+      "text": "第四十七条以下全省性大型会议由省政府召开：（一）传达贯彻党中央、国务院重要会议精神，部署全省性工作的会议。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供会议召开的相关信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 180,
+      "text": "2002年6月下旬，当三年期限结束的时候，她赴山东大学进行学位答辩，论文题目就是《诗歌翻译的韵律问题》。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供个人经历和学术成果",
+      "is_target": false
+    },
+    {
+      "smp_id": 232,
+      "text": "H425是中航二集团的重点指令性项目，2001年11月由国防科工委正式立项批复，哈飞第一次自主担纲整机设计并作为项目责任单位开始研制。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供新闻、链接、情报供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 300,
+      "text": "国民政府拨抚金一万元(银元),后又每月发三百元家属抚恤费,颂发“少将第镀金匾。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "对抚恤金和匾额表示不满",
+      "is_target": true
+    },
+    {
+      "smp_id": 312,
+      "text": "4、镜子摆放不正确易招小人镜子在我们的生活中是常用的物品，如果在摆放中位置摆放的不对，那就会对主人不利的。一是在办公室中不要在对面摆放镜子，镜子对着人不好。在居家风水中镜子敢不要正对着床位，首先对夫妻双方不利，更重要的是导致招小人，因此一定要引起注意。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出摆放镜子不当的风水影响",
+      "is_target": true
+    },
+    {
+      "smp_id": 328,
+      "text": "Don'ttendtounderestimateyourself,mistakingdifficultiesandadversitiesforyourownincompetence.自卑的人把困难和不利也看做自己的无能，以至把安分守己、与世无争误认为有自知之明，而实际上往往被怯懦的面具窒息了自己鲜活的生命。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对自卑心态的反思和批评",
+      "is_target": false
+    },
+    {
+      "smp_id": 335,
+      "text": "笔者照录国民政府财政部税警总团藏于中国第二历史档案馆的战斗详报，将丘团长阵亡当天的情况向读者朋友作一介绍。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史资料供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 430,
+      "text": "（三）负责本部门、本系统突发公共事件的应急管理工作，贯彻落实突发公共事件应急预案，预防和处置本部门、本系统的突发公共事件。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出应急管理工作要求，推动改进措施",
+      "is_target": false
+    },
+    {
+      "smp_id": 482,
+      "text": "剑子负责收队擒人，最难应付的鱼当然得交给能力最高的警察。在其位忠其事，剑子蹙眉想了想为何这个人会在这个“恰巧”的时间里掌握了全部时机，问题需待深入挖掘，至此龙宿终于说了这一句话，儒雅的音色在这种夜里显得格格不入却又有着某种契合感，熟稔客套，“那么剩下的事，就交给人民的好公仆吧。”",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "描述场景，抒发情感",
+      "is_target": false
+    },
+    {
+      "smp_id": 486,
+      "text": "一种说法，聃国在今天宝鸡金台一带。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-推测",
+      "llm_reasoning": "基于线索进行猜测或推理",
+      "is_target": false
+    },
+    {
+      "smp_id": 515,
+      "text": "穿越者需体魄强健，吃苦耐劳，方能有始有终。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调穿越者所需品质，表达肯定",
+      "is_target": false
+    },
+    {
+      "smp_id": 578,
+      "text": "创办优质教育，必须要有名副其实的品牌，要有使师生真正受益的特色，要勇于攀越教育的制高点。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出创办优质教育的具体要求",
+      "is_target": false
+    },
+    {
+      "smp_id": 636,
+      "text": "尽管这样，清政府仍捏造一个“虐待侍婢的罪名，趁赛金花到南市丹桂戏院看戏之机，将其拘捕，发配回原籍黟县。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指责清政府捏造罪名，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 750,
+      "text": "做内窥镜下取胚手术前女性朋友需要注意的问题有很多，饮食是最需要注意的问题之一。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出具体注意事项，指导行为",
+      "is_target": false
+    },
+    {
+      "smp_id": 752,
+      "text": "御前会议最初执行国王的一般任务，其任务后来分成了若干部门。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史信息，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 833,
+      "text": "可见，科学问题就是可以被实证的，在观察与实验后进行描述和解释的过程中，通过对科学背景知识的分析而产生的问题。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "描述科学问题的定义和产生过程",
+      "is_target": false
+    },
+    {
+      "smp_id": 951,
+      "text": "你好，请问一下，在从化市江埔街下罗沙的家里开一间无牌无证的铁打医院算违法吗……经营好久了，医得很不好……这怎么处理好呢……谢谢",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-提问",
+      "llm_reasoning": "寻求关于违法性和处理方法的答案",
+      "is_target": false
+    },
+    {
+      "smp_id": 956,
+      "text": "越来越喜欢选择去电影院看场电影，电影院里的两个小时总给我一种与世隔绝的感觉。让我能离烦恼远远的。而电影散场后，生活还是生活，电影也只能是电影。———《我很清醒，只是偶尔逃离世界》",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对电影观影体验的个人感受和情绪",
+      "is_target": false
+    },
+    {
+      "smp_id": 1041,
+      "text": "3、犯冲的格局我们知道小人整人是有目地性的，是具体冲着某个人的，因此风水上犯冲的格局就易招小人。最主要的还是自己所坐的位置看看是不是犯冲，比如说你的办公桌正好被门冲，这对你就不利。居家中的床位也是，不要正对着门，这都不好。沙发位置也是如此，一定要注意。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提供风水布局建议以避免招小人",
+      "is_target": false
+    },
+    {
+      "smp_id": 1115,
+      "text": "广州第三次入冬失败，我又默默的把刚放起来两三天的夏凉被和风扇拿出来了",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对天气变化的情绪反应",
+      "is_target": false
+    },
+    {
+      "smp_id": 1522,
+      "text": "会计人员调动工作或离职时，必须与接管人员办清交接手续。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出工作交接的具体要求",
+      "is_target": false
+    },
+    {
+      "smp_id": 1686,
+      "text": "其实，大多情况下，没有你想象的那么严重：“你的抑郁症是矫情，你的拖延症是懒，你的强迫症是闲的发慌，你的失眠是根本不困，你的选择恐惧症是因为穷。”",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出具体缺点，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 1722,
+      "text": "也许我们经常会觉得自己的人生很失败，明明我们是那么努力的做好一切，却总是不如人意，我们一直很认真的付出去讨好心爱的人，却总是不为所动，我们尽心的去完成自己想要的事业，却终究一败涂地。那时我们多么不甘心，哪怕赢一次也好，可惜我们生命里没有出现电视剧中励志温暖的人，我们只想静静。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达个人情绪和不满",
+      "is_target": false
+    },
+    {
+      "smp_id": 1734,
+      "text": "编印电话号簿是电信通信部门基本业务之一，不得与其他单位及外商合资或合作经营。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供信息，说明电信通信部门的基本业务规定",
+      "is_target": false
+    },
+    {
+      "smp_id": 1743,
+      "text": "【测试一下男生为什么不敢追你】你是否苦恼过没有男生的主动追求：来测试一下原因吧。你去非洲、口渴的快要死掉了、可是当地只卖4种饮料……你勉强会选哪一种……【A】黑蜘蛛苦瓜汁、【B】新鲜蛇血椰汁……【C】毛毛虫西米露……【D】呛味鳄鱼肉汁，（解析如图）。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-调侃",
+      "llm_reasoning": "玩笑、玩梗，看热闹的心态",
+      "is_target": false
+    },
+    {
+      "smp_id": 1867,
+      "text": "孤单的定义，到底是什么？把你置身在人群中跟他们嬉笑打闹就是不孤单了？所谓朋友，就是解决孤单的工具吗？只有无所事事的人才会觉得孤单，朋友是在志趣相投的领域不经意偶遇，而不是为了突显自己的人气而随意结识的群体。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "对孤单的定义和朋友的作用提出质疑和批评",
+      "is_target": true
+    },
+    {
+      "smp_id": 1882,
+      "text": "永远不要去羡慕别人的生活，即使那个人看起来快乐富足。也永远不要去评价别人是否幸福，即使那个人看起来孤独无助。你不是我，怎知我走过的路，看过的风景，怎知我心中的乐与苦。幸福，如人饮水，冷暖自知。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "强调个人感受和幸福的主观性",
+      "is_target": false
+    },
+    {
+      "smp_id": 1960,
+      "text": "第二十九条公共机构违反规定用能造成能源浪费的,由本级人民政府管理机关事务工作的机构下达节能整改意见书,公共机构应当及时予以落实。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供关于公共机构节能整改的规定和措施",
+      "is_target": false
+    },
+    {
+      "smp_id": 2123,
+      "text": "发现对年满十八周岁后余刑在二年以上的罪犯没有转送监狱的，或者混押被政府收容教养的未成年人的，应当依法提出纠正。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出依法纠正的建议",
+      "is_target": false
+    },
+    {
+      "smp_id": 2133,
+      "text": "4.平衡饮食：肝癌病人消耗较大，必须保证有足够的营养。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出具体饮食建议以保证营养",
+      "is_target": false
+    },
+    {
+      "smp_id": 2337,
+      "text": "3、公开时限应当主动公开的各类政府信息产生后，各级各部门将尽量在第一时间内予以公开，最晚自信息产生后的20个工作日内予以公开。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供政府信息公开时限规定",
+      "is_target": false
+    },
+    {
+      "smp_id": 2475,
+      "text": "地铁里如果有人挑衅逼你打架要小心了，北京台刚播一哈尔滨的案子，老公把老婆耳膜刺破，然后让女的地铁里找人寻衅，引发冲突，报警后，去医院，再索赔。亏着民警发现问题破获。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出具体缺点，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 2537,
+      "text": "本书讨论了软件行业的七个基本问题，并把软件公司的商务模型归纳为三种：产品型，服务型，混合型。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供书籍内容概述，供他人了解",
+      "is_target": false
+    },
+    {
+      "smp_id": 2631,
+      "text": "干栏应该全部悬空的，如傣家的竹楼。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达个人观点，带有情绪色彩",
+      "is_target": false
+    },
+    {
+      "smp_id": 2690,
+      "text": "1946年后当选第一届国民大会代表，党团合并后当选国民党第六届中央执行委员，国民政府立法院立法委员。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供个人历史背景信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 2723,
+      "text": "特点是清理掉ddos的垃圾流量保留住正常进入的访问流量）一般用一月即可，攻击打不下来就不会在攻击，建议只用一月。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出具体使用建议",
+      "is_target": false
+    },
+    {
+      "smp_id": 2745,
+      "text": "各地区各部门在执行《责任追究办法》中的重大情况和建议，请及时报告中央。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供信息，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 2862,
+      "text": "你在为了出门之后钥匙忘记带烦恼！煤气忘记关而着急吗？你还在担心液化气泄露而担惊受怕吗?你还是在为了上班之后为了通风窗户开着，忽然刮风下雨而担心？还是三暑天或者是大腊月天下了班到家之前提前把空调打开享受一下凉爽和暖和和的空间呢？这些你都不用担心、不要着急，只要你装上我们的智能家居系...全文",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出智能家居解决方案，减轻生活烦恼",
+      "is_target": false
+    },
+    {
+      "smp_id": 2877,
+      "text": "他自恃《申报》的机构在上海租界里，国民党政府奈何不了他，所以在国民党政府有关重大政治经济举措上，常常旁敲侧击予以批评。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出具体缺点，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 2933,
+      "text": "第二十三条国务院核工业主管部门负责管理放射性矿产地质资料的汇交工作，并接受全国地质资料管理机关的业务指导。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供关于放射性矿产地质资料汇交工作的管理信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 2959,
+      "text": "雅客要求各部门各岗位，在履行职责同时主动积极地协助他人完成工作。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出各部门岗位应主动协助他人完成工作",
+      "is_target": false
+    },
+    {
+      "smp_id": 2960,
+      "text": "#搞笑文艺小青年#岛国科研人员为了解决顾客洗头发时太无聊这个问题，专门研发出一个这样的挤洗发水的东西",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-调侃",
+      "llm_reasoning": "以幽默的方式评论科研人员的发明",
+      "is_target": false
+    },
+    {
+      "smp_id": 2980,
+      "text": "我还有最后一个问题袖底好玩儿吗…",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-提问",
+      "llm_reasoning": "询问某个事物的趣味性",
+      "is_target": false
+    },
+    {
+      "smp_id": 3044,
+      "text": "政府宣传和意识的提高，绿色环保、健康低碳的大众理念下，功能型腻子粉才会适应这样的消费市场。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出适应市场需求的建议",
+      "is_target": false
+    },
+    {
+      "smp_id": 3108,
+      "text": "💝💝💝2015年官方最新大豹纹，大合照，我家都有滴",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-调侃",
+      "llm_reasoning": "玩笑、玩梗，看热闹的心态",
+      "is_target": false
+    },
+    {
+      "smp_id": 3116,
+      "text": "这其中，南京与其跨省卫星城之间的联系，由于独特的区位条件，加上双方政府介入程度较高，因而也最为紧密。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供关于南京及其跨省卫星城联系的信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 3204,
+      "text": "于是这种非存在的东西也必须赋予一种存在的意味，或者赋予一种形而上学的现实性的意味②。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "对非存在的事物赋予存在意味表示质疑和批评",
+      "is_target": true
+    },
+    {
+      "smp_id": 3270,
+      "text": "苦艾草的枝叶是绿色的，并在一面有银色的发丝状须。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "描述植物特征，提供信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 3436,
+      "text": "不在意你的人，永远会找出一堆理由告诉你为什么不行，而在意你的人，也许千难万难，也不会阻挡他寻你的脚步。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出不在意的人找理由拒绝，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 3451,
+      "text": "电力行政执法人员在检查用电情况和窃电行为时，应当出示省人民政府统一制发的行政执法证件。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供用电检查相关法规信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 3693,
+      "text": "州政府对带有孩子的被遗弃的妻子或丈夫、丈夫在监狱的妻子以及无人照顾的孩子们给予救助，但大部分社会福利由国家政府负责。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供社会福利信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 3705,
+      "text": "施工中发现地址岩层好，经设计部门同意，少挖石方1万立方米，节约帷幕灌浆2300立方米，总计完成基础开挖量10.5万立方米。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "分享施工中的具体数据和成果",
+      "is_target": false
+    },
+    {
+      "smp_id": 3787,
+      "text": "北京朗伯特光电技术开发研究所研制的一系列逆反射测量仪主要用于实验室、生产现场、质量监督、工程施工、监理和科研等部门。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供产品信息供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 3959,
+      "text": "岁数大了，这点酒喝的。早起感觉脑供血不足，现在感觉心血不足",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达个人感受和情绪",
+      "is_target": false
+    },
+    {
+      "smp_id": 3976,
+      "text": "6、民政部门负责应急救灾物质的救助。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供信息，说明民政部门的职责",
+      "is_target": false
+    },
+    {
+      "smp_id": 4119,
+      "text": "落下的功课，迟早要补上。眼下开始学习化妆，女性在职场很有必要化妆。因为大家都化妆，不化妆的人就是懒惰会被减分。女性生存游戏，除了有游戏精神，还得遵守游戏规则。再说了，三分长相七分打扮，即便有精神主张，内外兼修还是有必要的。退一万步来说，何必苦苦找输。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出化妆在职场中的必要性，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 4203,
+      "text": "1概述ELAF压力传感器:ELAF系列低成本力传感器开创了以前由于成本和性能限制而无法开拓的新市场。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "介绍ELAF压力传感器的特点和开创的市场",
+      "is_target": false
+    },
+    {
+      "smp_id": 4269,
+      "text": "十、承办县人民政府交办的其他事项和任务。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供政府交办事项的信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 4308,
+      "text": "4)如有问题请与生产商技术联系。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供解决问题的联系方式",
+      "is_target": false
+    },
+    {
+      "smp_id": 4365,
+      "text": "【孩子\"成人化\"到底谁的错？】如今的孩子很多心理年龄都比实际年龄大，如何引导才不会矫枉过正？原则1：遵循孩子天性。当孩子有自我判断力时，本着\"与孩子做朋友、一同成长\"教育方式；原则2：做当下年龄该做的事。当孩子不能再保持\"稚嫩\"，按最有利于其成长的方式进行教育。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "讨论孩子心理年龄问题，带有对现状的质疑",
+      "is_target": true
+    },
+    {
+      "smp_id": 4402,
+      "text": "12、完成区委、区政府交办的其他事项。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-呼吁",
+      "llm_reasoning": "提出完成交办事项的要求",
+      "is_target": false
+    },
+    {
+      "smp_id": 4414,
+      "text": "尖锐湿疣治疗，有的患者感染尖锐湿疣后吓的要死要活，有的患者感染后谁也不能说，自己闷在心理，每天想，给自己造成巨大的心理压力，往往这样的患者治愈起来比较麻烦，复发率也高，反而那些好好治疗，心理没有压力的患者，复发率低，治疗快。尖锐湿疣就是一种传染性皮肤病，不要恐慌，不要害怕，好好治...展开全文c",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出治疗尖锐湿疣的心理压力对治愈和复发率的影响",
+      "is_target": true
+    },
+    {
+      "smp_id": 4501,
+      "text": "4、镜子摆放不正确易招小人镜子在我们的生活中是常用的物品，如果在摆放中位置摆放的不对，那就会对主人不利的。一是在办公室中不要在对面摆放镜子，镜子对着人不好。在居家风水中镜子敢不要正对着床位，首先对夫妻双方不利，更重要的是导致招小人，因此一定要引起注意。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出摆放镜子不当的风水问题，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 4529,
+      "text": "整体水平下降，状态出现问题，启动自我修复程序。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "情绪宣泄，非实质性内容",
+      "is_target": false
+    },
+    {
+      "smp_id": 4534,
+      "text": "实施土地开发利用标准，管理和监督城乡建设用地供应、政府土地储备、土地开发和节约集约利用。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出管理和监督土地开发利用的具体措施",
+      "is_target": false
+    },
+    {
+      "smp_id": 4805,
+      "text": "最近貌似看不到你刷微了，工作太忙了，着实辛苦…",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达关心和同情，情绪化表达",
+      "is_target": false
+    },
+    {
+      "smp_id": 4905,
+      "text": "3、加热：本仪器配用专门设计的水浴锅，必须先加水后通电，温控刻度0-99℃可供参考。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供使用说明和参数信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 4938,
+      "text": "不平衡都是日月积累下来的，得到的又是什么…抓在自己手里才是真的！",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-抱怨",
+      "llm_reasoning": "表达对不平衡现状的不满",
+      "is_target": true
+    },
+    {
+      "smp_id": 4968,
+      "text": "要“正确，就必须有高效能的分析系统，以过滤和加工感来的各种消息、情报、数据和信息等，“去粗取精、去伪存真、由此及彼由表及里。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调高效能分析系统的重要性，表达对系统功能的认可",
+      "is_target": false
+    },
+    {
+      "smp_id": 4976,
+      "text": "组织实施主要污染物排放总量控制和排污许可证制度，牵头实施环境保护目标责任制、主要污染物总量减排考核材料上报等。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-呼吁",
+      "llm_reasoning": "提出具体环保措施，呼吁实施",
+      "is_target": false
+    },
+    {
+      "smp_id": 5054,
+      "text": "第十四条常务委员办公会议不定期召开，研究重大问题，决定重大事项。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供组织会议信息，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 5071,
+      "text": "第四，要将农业与粮食问题置于气候变化政策讨论的议题内，通盘考虑生物能源生产与粮食价格的关系。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出将农业与粮食问题纳入气候变化政策讨论的建议",
+      "is_target": false
+    },
+    {
+      "smp_id": 5109,
+      "text": "《礼记·月令》中说，天子在春季应该“禁止伐木，毋覆巢，毋杀孩虫、胎夭、飞鸟。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "分享古代文献中的内容",
+      "is_target": false
+    },
+    {
+      "smp_id": 5209,
+      "text": "1984年——以威姆·乌登豪特总理为首的苏里南新内阁在原临时政府期满的当天，宣誓就职。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史事件信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 5261,
+      "text": "要说我对高桥凉介这个人物设定（是设定，不是这个人）最不满意的地方，就是有关他前女友的故事，他的前女友因为他和另一个男的自杀了。这是我最失望的一点，并不是因为他有过女朋友，而是如此狗血的剧情让我觉得和这部动漫和这个人基调不配。大概也是因为这个原因，此剧情也只出现在漫画版里，而非动画",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "认为剧情狗血，与动漫基调不符",
+      "is_target": true
+    },
+    {
+      "smp_id": 5414,
+      "text": "每件事情不管是好是坏终究被新的问题取代",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对事物更迭的感慨",
+      "is_target": false
+    },
+    {
+      "smp_id": 5436,
+      "text": "但到底是因为营养摄取问题导致毛孔角化，抑或是体质造成毛孔角化，只有专科医师才能正确判断，以利对症下药。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-求证",
+      "llm_reasoning": "表达对信息真伪的怀疑，寻求专业判断",
+      "is_target": false
+    },
+    {
+      "smp_id": 5491,
+      "text": "放弃该放弃的是无奈~放弃不该放弃的是无能:不放弃该放弃的是无知,不放弃不该放弃的却是执著~",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对放弃与坚持的不同看法，情绪化表达",
+      "is_target": false
+    },
+    {
+      "smp_id": 5550,
+      "text": "它提供了一个精确的数字24位的压力和温度值以及不同的运作模式，用户得以优化转换速度和电流消耗。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出优化转换速度和电流消耗的方法",
+      "is_target": false
+    },
+    {
+      "smp_id": 5576,
+      "text": "国际水资源管理，是以国际河流为研究对象，研究其开发、利用、保护和协调等相关问题。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供关于国际水资源管理的定义和研究对象",
+      "is_target": false
+    },
+    {
+      "smp_id": 5682,
+      "text": "人际关系什么的真是很烦的一课🙅🏻不准玻璃心",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达个人情绪，非实质性辩论",
+      "is_target": false
+    },
+    {
+      "smp_id": 5796,
+      "text": "填写步骤：  在快照相关问题页，有5个区域可以填写，其中标题、链接和联系邮箱为必填项。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-提问",
+      "llm_reasoning": "询问填写步骤的具体信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 5972,
+      "text": "吴歌《子夜歌》《懊依歌》《十二月风俗山歌》《江南百姓苦愁愁》《长工谣》等至今仍在流传。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供文化信息，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 6019,
+      "text": "2015-11-24，俄罗斯战斗机被土耳其跨境击，飞行员跳伞在空中即被射杀，图片流出。随即俄搜救直升机被反坦克弹摧毁。这应该是21世纪的中东危机一个比较大的转折点，留证。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供新闻事件供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 6105,
+      "text": "2.将压力稳定的压缩气源与测试仪“压缩空气的进气管（底座后端位置）相连接，并连接“真空输出（底座后端位置）和有机玻璃桶上的快速接头。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "描述了具体的连接步骤",
+      "is_target": false
+    },
+    {
+      "smp_id": 6199,
+      "text": "俄罗斯有点腹背受敌啊。本来是亲自上阵打击恐怖分子--顺便帮着阿萨德打击反对派，结果前面客机被人放炸弹搞下来，死了200多，这还没消停呢，这SU-24又被干下来了，飞行员还被违法人道主义的灭了。看普大帝如何处理，断然是咽不下这口气的。但资金是个问题。上合组织可有责任义务协助消灭恐怖分子哦。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出俄罗斯面临的困境和批评其应对措施",
+      "is_target": true
+    },
+    {
+      "smp_id": 6247,
+      "text": "2、根据本部门的目标计划和职位的KPI，将目标分解落实到具体责任人人，经理与目标执行的责任人进行沟通，在目标上达成共识。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出具体行动计划，强调目标分解和沟通共识的重要性",
+      "is_target": false
+    },
+    {
+      "smp_id": 6309,
+      "text": "田维明等，“台湾的入世准备工作，《世界农业问题研究（第四辑）》，479-488页，中国农业出版社，2001。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供书籍信息供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 6315,
+      "text": "〖北戴河〗立秋后8月份仍然是北戴河旅游的黄金时节，沿海边漫步欣赏风景非常惬意。夏季来北戴河主要是看海景、吃海鲜，以消暑、度假、休闲为好。清光绪二十四年清政府将北戴河区海滨开辟为“各国人士避暑地”，到1938年，这里被建成了一个带有殖民地色彩的避暑佳地，很值得去。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供旅游信息和历史背景",
+      "is_target": false
+    },
+    {
+      "smp_id": 6323,
+      "text": "7、承办市委、市政府交办的其他事项。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供市委、市政府交办事项的信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 6352,
+      "text": "马石店乡南夼村姜谦习的妻子遭日军枪杀后，她不满3岁的幼女瑞凤还在母亲怀里吃奶，12岁的长女和6岁的次女哭着喊着叫“妈妈回家。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-指责",
+      "llm_reasoning": "指责日军暴行，表达对遇难者的同情",
+      "is_target": true
+    },
+    {
+      "smp_id": 6591,
+      "text": "暂无单位接收的档案，可移交给企业主管部门或寄存、移交所在地综合档案馆保管。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出档案处理的建议",
+      "is_target": false
+    },
+    {
+      "smp_id": 6693,
+      "text": "艺术往往是现实生活的中和剂，在食不果腹，颠沛流离的原始时代，它的表现形式大多数时候是鲜活明快的，然而在物质文明空前发展的现代，却随时上演着苦情戏，于是有这么一个有趣的现象，当人心情舒畅的时候，热衷于追求虐心的戏码，而当内心饱受煎熬时，却更偏爱喜剧。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "表达对艺术与现实生活关系的积极看法",
+      "is_target": false
+    },
+    {
+      "smp_id": 6763,
+      "text": "(八)、承担上级气象主管机构和本级人民政府交办的其他事项。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供职责描述，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 6796,
+      "text": "UE差压开关H100系列是性能比非常好的压力开关，广泛应用于工业过程及OEM用户一体化的设计及外壳的开关结构使其更加坚固，接线更加方便。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "介绍产品性能和应用",
+      "is_target": false
+    },
+    {
+      "smp_id": 6948,
+      "text": "县政府的一切工作遂由宋绍良负全责。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-指责",
+      "llm_reasoning": "将责任归咎于个人",
+      "is_target": true
+    },
+    {
+      "smp_id": 7018,
+      "text": "土耳其政府认为在叙利亚边境被击落苏-24的两名飞行员还活着，他们正在努力争取让叛军释放飞行员。/路透",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供新闻事件，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 7127,
+      "text": "高帅富：晚上我们做点让你肚子会更大的事情好不好。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-调侃",
+      "llm_reasoning": "玩笑、玩梗，看热闹的心态",
+      "is_target": false
+    },
+    {
+      "smp_id": 7135,
+      "text": "#中国政府网#就土耳其击落俄战机普京强调，俄战斗机被击落超出了通常的反恐范畴，属于“袭击”事件，恐怖分子的帮凶从背后给俄罗斯以打击。他说，俄罗斯已经掌握了有关恐怖分子从叙利亚境内向土耳其运输石油的情报。普京说；这一事件将对俄土关系带来严重影响。俄方将对战机被击落一事进行慎重分析。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指责土耳其击落俄战机，表达不满",
+      "is_target": true
+    },
+    {
+      "smp_id": 7191,
+      "text": "而要实现社会主义工业化，又必须对生产资料的私有制实行社会主义改造。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "对私有制进行改造的批评态度",
+      "is_target": true
+    },
+    {
+      "smp_id": 7197,
+      "text": "孔粗大看似不恐怖，因为远看并不吓人，其实近看有一个个小坑洞，看着就不舒服。现在不少妹纸也知道要收缩毛孔，但应该先分得清楚毛孔类型，因为不同的毛孔解决的方法不同，要根据自己的类型跟肤况对症下药才能有效收缩毛孔。今天就来了解一下毛孔的类型，看看自己是属于哪种",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出针对收缩毛孔的建议，强调分清毛孔类型的重要性",
+      "is_target": false
+    },
+    {
+      "smp_id": 7371,
+      "text": "11.采菱辛苦废犁鉏，血指流丹鬼质枯。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "抒发感慨，情感化表达",
+      "is_target": false
+    },
+    {
+      "smp_id": 7451,
+      "text": "两个人在一起久了真的就是亲情了，就像两个小伙伴，男的是不是都像小孩，那天非要给我画个手表，今天捡到一个尺子非要把我绑起来，",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对关系的感慨和情绪",
+      "is_target": false
+    },
+    {
+      "smp_id": 7477,
+      "text": "新校区建设工程被潮州市人民政府列为潮州市重点工程建设项目。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供新闻、链接、情报供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 7484,
+      "text": "海伦已被省委、省政府确定为14个经济实力较强、辐射力最大的市县之一。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供官方信息，分享市县经济实力情况",
+      "is_target": false
+    },
+    {
+      "smp_id": 7511,
+      "text": "随着政府公布下穿广州火车东站的林和中路行车隧道及行人隧道将于2009年底开通，过道乘客有望不经地铁付费通道横穿广州火车东站大楼。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供新闻信息，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 7741,
+      "text": "【年羹尧学艺】《清稗类钞》：羹尧7岁，父请一道人来家教习。道人与羹尧居楼上，饮食便尿以绳上下，约定3年下楼。第1年但闻步履声，若演阵。次年书声朗朗彻夜不息。第3年寂然无声，二人似相对瞑坐。会母病，捶床哭泣欲见儿，父无奈置梯呼儿，道人张目：“完了,学备而养欠,他日必因此殒命。”后果祸发。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "描述故事，表达情感",
+      "is_target": false
+    },
+    {
+      "smp_id": 7825,
+      "text": "（十二）承办市政府交办的其他事项。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-呼吁",
+      "llm_reasoning": "请求市政府交办其他事项",
+      "is_target": false
+    },
+    {
+      "smp_id": 7833,
+      "text": "我是你的软肋又是你的盔甲？爱一个人到底什么感觉？清欢和腐生又是什么关系？",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对爱情的疑惑和思考",
+      "is_target": false
+    },
+    {
+      "smp_id": 7908,
+      "text": "作为女人，最关键的是应该做个人，然后才是个女人。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调个人价值，肯定女性独立",
+      "is_target": false
+    },
+    {
+      "smp_id": 7975,
+      "text": "而且与部门与部门之间的协调关系密切相关。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达情绪，非实质性内容",
+      "is_target": false
+    },
+    {
+      "smp_id": 8049,
+      "text": "【小苏打】小苏打可以用来做去角质，磨砂膏的效果让你摆脱腋下黑的苦恼。它还助于去除死皮细胞，这也是腋下黑的主要原因。小苏打用水调稠，然后用来擦洗腋下。然后用清水洗干净，一周3次。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提供去角质方法，指导使用频率",
+      "is_target": false
+    },
+    {
+      "smp_id": 8050,
+      "text": "自卸式垃圾车garbagedumptruck装有液压举升机构，能将车箱倾斜一定角度，用于实现垃圾依靠自重能自行卸下的专用自卸运输车。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供关于自卸式垃圾车的信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 8179,
+      "text": "现实总是一次又一次给我们带来挑战。我们面对现实，才能得以生存。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调面对现实的必要性，表达积极态度",
+      "is_target": false
+    },
+    {
+      "smp_id": 8184,
+      "text": "随着生活水平的越来越高，我们对于自己的生活环境以及质量的要求都有大幅度的提高，尤其是我们子什么健康状况。但是脚后跟疼却是困扰我们很多人的一个健康问题，而脚后跟却也并不是简单的疼痛，或许背后还隐藏着其他...",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对生活质量的关注和健康问题的担忧",
+      "is_target": false
+    },
+    {
+      "smp_id": 8307,
+      "text": "（三）增加负责市政府授权的行政复议案件议决和决策咨询的职责。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出增加职责的具体建议",
+      "is_target": false
+    },
+    {
+      "smp_id": 8374,
+      "text": "参赛犬只要求在所有犬展上，犬只的健康必须被放在头等重要的位置上。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "强调犬只健康的重要性，提出改进措施",
+      "is_target": false
+    },
+    {
+      "smp_id": 8407,
+      "text": "公司坚持以经济为中心，以房地产为主业，积极整合资源，提高核心竞争力，构建了一批有信念、社会责任感强的工作团队。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "对公司以经济为中心，积极整合资源，构建有信念的工作团队表示赞扬",
+      "is_target": false
+    },
+    {
+      "smp_id": 8417,
+      "text": "其来源大多是在唐、宋、元、明、清时期中央政府推行的羁糜政策及改土归流运动中，流改为汉姓沙氏，世代相传至今。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史背景信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 8487,
+      "text": "【杀虫气雾剂怎么保存】杀虫气雾剂中的有机溶剂都属于易燃易爆的化学药品、而且罐内具有一定的压力。如果保存不当会发生危险、不要放在高温暴晒的地方……要尽量放在比较阴凉通风的场所……不要挤压碰撞、以免发生意外。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-求证",
+      "llm_reasoning": "询问杀虫气雾剂的正确保存方法",
+      "is_target": false
+    },
+    {
+      "smp_id": 8506,
+      "text": "想来想去觉得自己在九玄的话怎么也该是个雷霆深木的双面才对～虽然当年好像是想进雷霆或者迷雾的，然而坛子里分院却给我分了个玄遗～",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达个人情绪和想法",
+      "is_target": false
+    },
+    {
+      "smp_id": 8515,
+      "text": "一大早的一位大师级别人物说给我把把脉（看字说性格），第一句就说对了",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "单纯的发泄情绪，含义不明/复杂",
+      "is_target": false
+    },
+    {
+      "smp_id": 8558,
+      "text": "广州市政府法制办法制研究中心，为广州市人民政府法制办公室直属的处级事业单位。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供机构信息供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 8637,
+      "text": "每两张一组的静态图片可以利用演示文稿效果交替转换，增加动感效果，又可以防止等离子显示屏出现白点残影(Burn-In)问题。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出利用演示文稿效果增加图片动感并防止显示屏问题的方法",
+      "is_target": false
+    },
+    {
+      "smp_id": 8645,
+      "text": "女孩就应该找个比自己大几岁的人过日子，成熟稳重有担当，懂得照顾人，越来越有体会。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "表达对成熟稳重男性的欣赏和认可",
+      "is_target": false
+    },
+    {
+      "smp_id": 8690,
+      "text": "从明天起我们就开始工作，你只要把我们当作穷亲戚家的姐妹看待就好了。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出具体相处方式",
+      "is_target": false
+    },
+    {
+      "smp_id": 8706,
+      "text": "女人必须清除体内的13大毒素，早一天看到，晚衰老一年！",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "强调清除毒素对衰老的影响，情绪化表达",
+      "is_target": false
+    },
+    {
+      "smp_id": 8779,
+      "text": "（c)各政府间工业产权组织在大会以及由大会建立的各委员会和工作组的会议上应由特别观察员代表。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供关于政府间工业产权组织会议的规则信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 8809,
+      "text": "OAD3先行图都出来了官方是有多快",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-求证",
+      "llm_reasoning": "表达对官方处理速度的疑问",
+      "is_target": false
+    },
+    {
+      "smp_id": 8841,
+      "text": "写作的人象画家不应该停止画笔一样：也是不应该停止笔头的！随便他写什麽！必须每天写！要紧的是叫手学会完全服从思想！——果戈理",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调写作的重要性，表达对坚持写作的肯定",
+      "is_target": false
+    },
+    {
+      "smp_id": 8911,
+      "text": "妈妈：“这么好的天你应该在外面玩”。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对天气好的感受，带有情绪色彩",
+      "is_target": false
+    },
+    {
+      "smp_id": 8968,
+      "text": "龙塘村龙塘经联社在石岐南面9公里，五桂山镇政府西面4公里处，驻大山脚村。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供地理位置信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 9016,
+      "text": "公园本来是黄浦江边的滩涂沼泽，1956年上海市政府疏浚河道开垦荒地后辟为苗圃。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史信息，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 9129,
+      "text": "（四）旅游资源近几年来，随着恰库尔图到福海县的公路和“635伴渠公路的开通，改变了一八二团封闭落后的交通条件。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供旅游交通信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 9161,
+      "text": "遇事不惊，看起来是个心态问题，其实与人的性格有直接关系，往往依赖型性格遇事容易慌乱。同时，与个人阅历也是分不开的。经历的事情少，当突然面对一件突发事件时，紧张情绪便控制了整个思维，惊慌恐惧，主见丧失，潜意识中随之产生了一种依赖感",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出心态问题与性格、阅历的关系，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 9224,
+      "text": "1915年，他到北洋政府做幕僚。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史人物活动信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 9248,
+      "text": "马为了在城市落户口，就娶了驴当老婆。当年马和驴就生了个可爱的宝贝孩子，取名：“马，累！”去给孩子报户口，工作人员没看满楚，直接写了个骡字，然后问：“这骡的爹是谁？杂没有姓？”",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-调侃",
+      "llm_reasoning": "以幽默的方式表达对户口登记错误的调侃",
+      "is_target": false
+    },
+    {
+      "smp_id": 9313,
+      "text": "郎西疑整容！据某媒体报道，郎西近日stellang专辑回归照据以前red回归照改变巨大！脸变尖了，鼻子变高了而且胸变大了众多郎西粉丝纷纷表示不可能，且郎西本人亲自否定。到底是不是真的整容呢？详细内容及背后真相我们会进行跟踪报道。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-求证",
+      "llm_reasoning": "表达对信息真伪的怀疑，寻求核实",
+      "is_target": false
+    },
+    {
+      "smp_id": 9315,
+      "text": "⑥根据政府和劳工局指示行使其它职责。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "分享政府指示和职责行使信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 9340,
+      "text": "今天和老师交流，他说我是个害羞的人。我在想，这点是不是有点不好，然后我为什么会害羞，然后在想该如何看待才能有所改变或不变。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达个人情绪和思考过程",
+      "is_target": false
+    },
+    {
+      "smp_id": 9428,
+      "text": "除此以外，各公司会根据用户租赁的不同车型，收取相应的押金.一．承租方应按要求携带有效证件，与业务部门签订租车合同。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供租车流程信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 9435,
+      "text": "这样的销售方式，结缘率应该是百分之百吧",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "表达对销售方式的高度评价",
+      "is_target": false
+    },
+    {
+      "smp_id": 9449,
+      "text": "水果没有告诉你的那些西瓜哈密瓜：挑西瓜时！要挑花纹像是撑开一样：色泽比较深的！轻轻拍打听声音，应该感觉有点空洞；震手！这样的西瓜是沙瓤的；哈密瓜要选网纹粗且密、香气较浓的……夏天怎么能缺少西瓜和哈密瓜呢！",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "描述挑选西瓜和哈密瓜的方法，带有情绪化的表达",
+      "is_target": false
+    },
+    {
+      "smp_id": 9459,
+      "text": "#瑞丽美甲整骨反馈#来整骨的美眉一般都对自己的脸型不满意，瑞丽美甲就是帮你找回自信的好帮手。[星光]肥胖可以减，黑可以美白。骨骼大怎么办？磨骨削骨太恐怖了[惊恐]纯中医手法自然内推颧骨，柔和脸部骨骼线条。骨骼改变真的只能找瑞丽美甲专业整骨。[花朵]",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "推荐瑞丽美甲整骨服务，帮助改善脸型",
+      "is_target": false
+    },
+    {
+      "smp_id": 9493,
+      "text": "我问毕业的师兄，你在干嘛？他发了这张图片给我，我瞬间明白了什么",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "分享图片以传达信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 9614,
+      "text": "由此可见小人是生活中常见的、是对我们不利的，因此一定要预防这类事件的发生。小人确实有时候另我们防不胜防，但我们一定要防，千万不能让小人得逞。小人得逞确实能给我们带来非常不利的影响，严重的会影响人的一生的。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出小人的不利影响，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 9625,
+      "text": "华夏七星灸的优势在于治未病及时发现身体微小问题并消灭在萌芽中。已经透析的肾病患者，缓解的时间比较漫长，还要接受病气所致的各种反应以及医院的恐慌---指标用来吓人的。成都·新城市广场（商...",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出医院指标吓人，对透析肾病患者治疗过程不满",
+      "is_target": true
+    },
+    {
+      "smp_id": 9674,
+      "text": "三十岁的男人，八零末，应该说也赶上了时代的潮流与发展，还算跟得上，可是，偏偏做出一件又一件小井市民的蠢事，让我不得不对你重新审视，重新定位",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出具体缺点，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 9704,
+      "text": "佛陀并不想让他的思想成为宗教；事实上，他反对盲从，反对接受不经过亲自检验的东西。据说他的临终遗言是：“你们每个人都必须成为照亮自己的明灯”…",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调独立思考，反对盲从",
+      "is_target": false
+    },
+    {
+      "smp_id": 9869,
+      "text": "GoGoJapan20100523本周节目从内容上看应该是年初0118期之前的一期。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-推测",
+      "llm_reasoning": "根据节目时间推测内容顺序",
+      "is_target": false
+    },
+    {
+      "smp_id": 9960,
+      "text": "2007年9月14日，外交部长杨洁篪与来访的伊朗政府特使、内政部长普尔－穆罕默迪举行会谈。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供新闻事件，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 10030,
+      "text": "解放后党和人民政府十分关怀湘桂铁路的建设，从1950年10月10日起，根据党中央的指示，修筑来邕铁路。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史信息，分享历史事件",
+      "is_target": false
+    },
+    {
+      "smp_id": 10055,
+      "text": "#土耳其击落俄战机#巧了，前天摄制组刚刚采访了土耳其伊斯坦布尔大学汉学系主任。采访前和他的博士生聊天，言：土耳其宿有大国情节，自视甚高，却暂无大国实力。土周边局势错综复杂，历来是大国角力场，土耳其身处其中，苦不堪言，唯图自保。此次土耳其突然发力，作此变局，如无欧美支持，恐未敢如此。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出土耳其自视甚高却实力不足，并对其行动表示质疑",
+      "is_target": true
+    },
+    {
+      "smp_id": 10083,
+      "text": "没了就没了，何必苦了眼泪；有了就有了，缘何醉了鼻梁",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "单纯的发泄情绪，含义不明/复杂",
+      "is_target": false
+    },
+    {
+      "smp_id": 10141,
+      "text": "《七龙珠AF》应该不会出现,因为这不是鸟山明的作品,没有得到他的许可,在这种情况下《AF》如果出版就属于侵权的行为,所以《AF》可能永远也不会出。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出侵权行为，表达不满",
+      "is_target": true
+    },
+    {
+      "smp_id": 10145,
+      "text": "如果这个世界上有卖后悔药的。我相信每个人都希望拥有、就可以在每次吵架……冷战之后吃上一颗药；就全部忘掉。重新开始了……真可惜！没有这种药、而且就算有。总吃后悔药也会产生抗药性：每一次的争吵留下一点伤害：积少成多：就会成为你的负担和他的烦恼。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对后悔药存在的渴望和对争吵伤害的感慨",
+      "is_target": false
+    },
+    {
+      "smp_id": 10269,
+      "text": "还先后担任县文物管理组副组长、县文物管理委员会委员，协助人民政府调查、征集、鉴定文物数百件之多。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "描述了担任重要职务并协助政府有效工作",
+      "is_target": false
+    },
+    {
+      "smp_id": 10495,
+      "text": "惧怕的不是困难本身，而是被因困难而产生的自己预想中的恐怖场景吓退。嗯，所以说，或许害怕的，是那个不足以成事，还不够强大的自己吧。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对自身能力的担忧和反思",
+      "is_target": false
+    },
+    {
+      "smp_id": 10630,
+      "text": "征服亚摩利人的事件所带来的教训: 此次争战是以色列在开展迦南征服战之前的序幕战,以色列得胜的消息传遍了迦南全地,以色列成为周边国家一致颤惊恐惧的对象。这件事暗示:①对以耶和华为元帅的耶和华之军队而言,不论其军事力量,绝没有失败;②属世的权柄惧怕由耶和华与之同在的百姓即圣徒。圣经精读本",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史事件的背景和启示",
+      "is_target": false
+    },
+    {
+      "smp_id": 10663,
+      "text": "当然，在一个系统内可以讨论学习、动机、个性和社会行为等问题。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "内容表达了对系统内讨论主题的观点，但非实质性辩论",
+      "is_target": false
+    },
+    {
+      "smp_id": 10697,
+      "text": "协助区委、区政府落实党风廉政建设责任制。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-呼吁",
+      "llm_reasoning": "请求落实党风廉政建设责任制",
+      "is_target": false
+    },
+    {
+      "smp_id": 10759,
+      "text": "就这么一直撸花千骨……我要受不了我自己了",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-吐槽",
+      "llm_reasoning": "表达对重复行为的负面情绪",
+      "is_target": false
+    },
+    {
+      "smp_id": 10787,
+      "text": "有两种悲剧，一种叫未来一种叫过去，但是惧怕未来的都拥有一个美好的过去，惧怕过去的都拥有一个美好的未来，其实所谓的美好并不是真正的美好，所谓的惧怕也不是真正的糟糕。惧怕未来是因为害怕改变，惧怕过去是因为沉迷虚荣。然而现实是，只有改变才是最大的不变，虚荣是陷阱|菏泽·牡丹...",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出惧怕未来和过去的根源，带有批判意味",
+      "is_target": true
+    },
+    {
+      "smp_id": 10788,
+      "text": "郭庄东坡村位于山东省淄博市博山区郭庄乡政府驻地东1公里处。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供地理位置信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 10814,
+      "text": "费用来源“人工影响天气作业的费用主要来自于地方政府。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供信息来源和费用构成",
+      "is_target": false
+    },
+    {
+      "smp_id": 10822,
+      "text": "你的问题在于：读书不多而想得太多",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出个人缺点，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 10841,
+      "text": "当你情绪化地指责别人时，一定是自己内心有过不去的负面情绪。也许是羞愧、自责，也许是不甘、委屈，也许是恐惧，也许是害怕丢脸、害怕失去……总之，好好去面对自己这些情绪，再去和那个应该被指责的人沟通，效果会更好。别让别人为你自己该负责的情绪买单。北京·兆丰园三区",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-指责",
+      "llm_reasoning": "指责他人，带有负面情绪",
+      "is_target": true
+    },
+    {
+      "smp_id": 10963,
+      "text": "昨天夜里十点就早早洗漱完毕上床，心想我要当乖娃娃早睡早起健康生活勤奋工作。正准备睡前阅读，拿来kindle发现没电。就去书架抓了本吃灰两月有余的天命不足畏。随手一翻就开始读，中途突然想起来上个厕所，侧身望了一眼时钟。wtf！2点！400k字我看了一半。强烈的罪恶感袭来，赶紧睡觉。",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "描述个人经历，表达情绪",
+      "is_target": false
+    },
+    {
+      "smp_id": 10987,
+      "text": "但问题是如果出现了重复的情况我们就必须要判重，但是朴素的判重是可以达到状态数级别的，其实我们可以考虑用hash表来判重。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出使用hash表进行判重的方法",
+      "is_target": false
+    },
+    {
+      "smp_id": 11078,
+      "text": "当然，中国亦要加快经济结构转型，通过扩大内需市场减少对出口的倚赖，切实提高居民收入水平，逐步化解人民币升值压力。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出经济结构转型的具体措施",
+      "is_target": false
+    },
+    {
+      "smp_id": 11153,
+      "text": "【你为何而忙】成功的人每天都在忙碌，平庸的人每天也在忙碌，而时间对每个人来说是绝对公平的，那么，两者之间的差距到底是如何产生的呢？大量的事实证明，80%的人都不知道自己在为什么忙，很可怕的是，他们已经习惯了这种忙碌的状态。——《时间管理》",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出忙碌状态的问题，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 11242,
+      "text": "韩国微恐漫画灵魂借体的故事....最后那个男的到底是谁？？",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-提问",
+      "llm_reasoning": "寻求事实性答案，询问故事情节",
+      "is_target": false
+    },
+    {
+      "smp_id": 11399,
+      "text": "用途问题是人们修建这些地下城市有什么用途?",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-提问",
+      "llm_reasoning": "询问修建地下城市的用途",
+      "is_target": false
+    },
+    {
+      "smp_id": 11616,
+      "text": "（二）、抓方法，双向选择，强化责任，调动干部工作积极性在对党政干部队伍教育管理上，七方镇委注重创新工作方法。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "肯定了七方镇委在党政干部队伍教育管理上的创新工作方法",
+      "is_target": false
+    },
+    {
+      "smp_id": 11760,
+      "text": "其中，每个故事，每篇诗文，每则谜联都堪称语言殿堂中的精品，魅力无穷，直至久远。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "表达对故事、诗文、谜联的高度评价",
+      "is_target": false
+    },
+    {
+      "smp_id": 11765,
+      "text": "在琳琅满目的货架上，往往新颖有趣的创意包装才能吸引到顾客的目光，有时候顾客买的不是商品本身，而是创意十足的包装，包装应该不仅仅作为商品包装，更应该是一件艺术品。好的包装设计是会给产品加很多分的，",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调创意包装的重要性，表达对包装设计的赞赏",
+      "is_target": false
+    },
+    {
+      "smp_id": 11864,
+      "text": "741.明天又奔去老区，看看赣到底会干成什么样子，在路上的日子只能在未来回望来时，或许才明白所有的意义或者原本一切皆无意义",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对未来的思考和对生活的感悟",
+      "is_target": false
+    },
+    {
+      "smp_id": 12019,
+      "text": "日本人在地震和海啸保持着异常镇静！不是一个好现象，历经大灾难人类的本能反应就是哭，闹，咆哮，伤心，愤怒。。日本是个压抑的民族，面对突如其来的重创，没有反应，或者反应不够，除非他们有超强的排解压力的能力，或者这创伤不够重大，都不是！情绪没有得到适当的宣泄，我怕引发下一轮的自杀潮！",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-抱怨",
+      "llm_reasoning": "表达对情绪未得到宣泄的担忧",
+      "is_target": true
+    },
+    {
+      "smp_id": 12097,
+      "text": "尖锐湿疣治疗，有的患者感染尖锐湿疣后吓的要死要活，有的患者感染后谁也不能说，自己闷在心理，每天想，给自己造成巨大的心理压力，往往这样的患者治愈起来比较麻烦，复发率也高，反而那些好好治疗，心理没有压力的患者，复发率低，治疗快。尖锐湿疣就是一种传染性皮肤病，不要恐慌，不要害怕，好好治...全文",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出患者因心理压力导致治疗困难和高复发率",
+      "is_target": true
+    },
+    {
+      "smp_id": 12304,
+      "text": "据赵歧《〈孟子〉题辞》所记，孟轲系“鲁公族孟孙之后，盖破落后迁于邹。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供历史信息供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 12384,
+      "text": "【玩俄罗斯方块10分钟就能让人忘却痛苦】美国西北大学精神科专家发现：玩“俄罗斯方块”时，由于要将方块到处移动，整个大脑都参与进来；此时，负责感官信息，也就是储存痛苦的那部分资源得到占用，从而达到忘却痛苦的目的，并能防止痛苦的记忆再次出现；玩10分钟就能起到效果",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供科学发现，供他人参考",
+      "is_target": false
+    },
+    {
+      "smp_id": 12634,
+      "text": "然后，将所有的管道连接，必须按照安装说明规范操作，注意封闭性和安装平整。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提出操作规范，指导安装过程",
+      "is_target": false
+    },
+    {
+      "smp_id": 12742,
+      "text": "但这种思维，战略层面的思维应该有。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "肯定战略层面的思维重要性",
+      "is_target": false
+    },
+    {
+      "smp_id": 12780,
+      "text": "韩校长要求班子成员要树立公仆意识、服务意识、责任意识和团结合作意识。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-赞扬",
+      "llm_reasoning": "强调树立公仆意识等，表达对班子成员的期望和肯定",
+      "is_target": false
+    },
+    {
+      "smp_id": 12794,
+      "text": "【孩子最易模仿家长这12个坏习惯】父母是孩子的第一任老师，一言一行都被孩子看在眼里。自己勤俭对孩子却大手大脚、喜欢拿自己孩子和别人比较、当着孩子宣泄不满、当众批评孩子、不爱运动……这些坏习惯，为人父母的你都有吗？（via人民日报）",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出家长不良行为，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 12885,
+      "text": "第三十六条  本团体换届或更换法定代表人之前必须接受社团登记管理机关和业务主管单位组织的财务审计。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供社团换届或更换法定代表人前的财务审计要求",
+      "is_target": false
+    },
+    {
+      "smp_id": 12942,
+      "text": "外在的房子不是问题，对相爱的人来说，彼此的心不就是最好的房子吗？--《冬日恋歌》",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-抒发",
+      "llm_reasoning": "表达对爱情的美好向往",
+      "is_target": false
+    },
+    {
+      "smp_id": 12954,
+      "text": "#漫画新闻#【电子山河】联合国报告称“中国成世界最大电子垃圾场”：70%电子垃圾流向中国。李嘉/漫画见今天北京晚报",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "分享新闻，提供信息来源",
+      "is_target": false
+    },
+    {
+      "smp_id": 13059,
+      "text": "广告公司的朋友说，现在北京的户外广告牌越来越不好卖了、客户说雾霾太重看不清楚，我不禁感慨现在客户越来越狡猾了……",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-抱怨",
+      "llm_reasoning": "表达对户外广告牌销售困难及客户态度的负面情绪",
+      "is_target": true
+    },
+    {
+      "smp_id": 13079,
+      "text": "清算是一种法律程序，社团注销时，必须进行财产清算。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供法律程序信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 13089,
+      "text": "第五条  农药研制者、生产者在农药产品生产前应当向省人民政府农业行政主管部门申请办理农药登记。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-分享",
+      "llm_reasoning": "提供农药登记的相关信息",
+      "is_target": false
+    },
+    {
+      "smp_id": 13226,
+      "text": "【最理性的熬夜手法，献给博里面的夜猫子们。。。】熬夜也要有技巧，才能依然身体硬朗，否则，铁打的身体~也受不了如此的日夜操劳噢～因此，想要熬夜，千万记住！",
+      "smp_emotion": "neutral",
+      "llm_intent": "表达-调侃",
+      "llm_reasoning": "玩笑、玩梗，看热闹的心态",
+      "is_target": false
+    },
+    {
+      "smp_id": 13253,
+      "text": "但根据梅班克和瑞恩的说法，实际原因仅仅只是Fuse中的商品门类太多。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "指出具体缺点，带有负面评价",
+      "is_target": true
+    },
+    {
+      "smp_id": 13354,
+      "text": "本期主要的抗日活动多以“克服台湾，效忠清政府为口号，代表是并称为“抗日三猛的简大狮、林少猫及柯铁虎。",
+      "smp_emotion": "neutral",
+      "llm_intent": "观点-批评",
+      "llm_reasoning": "批评抗日活动口号及代表人物",
+      "is_target": true
+    },
+    {
+      "smp_id": 13391,
+      "text": "（五）受政府委托承办或根据市场和行业发展需要组织、举办国内外展销会、展览会，促进石材产品、技术装备的市场流通。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-呼吁",
+      "llm_reasoning": "推动市场流通，促进行业发展",
+      "is_target": false
+    },
+    {
+      "smp_id": 13450,
+      "text": "四、关于贫困户的审核时限草案第十四条第一款规定了由乡镇人民政府审核确定贫困户，但未规定审核的时限。",
+      "smp_emotion": "neutral",
+      "llm_intent": "资讯-求证",
+      "llm_reasoning": "询问关于贫困户审核时限的具体规定",
+      "is_target": false
+    },
+    {
+      "smp_id": 13631,
+      "text": "3、犯冲的格局我们知道小人整人是有目地性的，是具体冲着某个人的，因此风水上犯冲的格局就易招小人。最主要的还是自己所坐的位置看看是不是犯冲，比如说你的办公桌正好被门冲，这对你就不利。居家中的床位也是，不要正对着门，这都不好。沙发位置也是如此，一定要注意。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "提供风水布局建议以避免招小人",
+      "is_target": false
+    },
+    {
+      "smp_id": 13783,
+      "text": "只有踏出第一步，才知道自己行不行。",
+      "smp_emotion": "neutral",
+      "llm_intent": "建议-建议",
+      "llm_reasoning": "鼓励尝试，提出行动建议",
+      "is_target": false
+    }
+  ],
+  "done_indices": [
+    8706,
+    515,
+    10759,
+    9224,
+    12304,
+    1041,
+    4119,
+    7191,
+    7197,
+    10269,
+    9248,
+    10787,
+    3108,
+    6693,
+    10788,
+    41,
+    13354,
+    3116,
+    5682,
+    6199,
+    7741,
+    10814,
+    578,
+    10822,
+    2631,
+    2123,
+    8779,
+    13391,
+    2133,
+    12885,
+    11864,
+    5209,
+    10841,
+    1115,
+    12384,
+    9313,
+    9315,
+    6247,
+    8809,
+    4203,
+    6763,
+    3693,
+    8307,
+    3705,
+    636,
+    9340,
+    2690,
+    3204,
+    134,
+    11399,
+    8841,
+    13450,
+    6796,
+    5261,
+    9869,
+    12942,
+    145,
+    7825,
+    1686,
+    7833,
+    12954,
+    2723,
+    5796,
+    6309,
+    6315,
+    4269,
+    6323,
+    180,
+    8374,
+    2745,
+    1722,
+    4805,
+    1734,
+    3270,
+    3787,
+    7371,
+    1743,
+    6352,
+    8911,
+    10963,
+    4308,
+    9428,
+    8407,
+    9435,
+    8417,
+    7908,
+    232,
+    9449,
+    9960,
+    10987,
+    750,
+    752,
+    9459,
+    12019,
+    10495,
+    13059,
+    8968,
+    4365,
+    9493,
+    13079,
+    7451,
+    2337,
+    13089,
+    6948,
+    5414,
+    7975,
+    8487,
+    4905,
+    300,
+    2862,
+    10030,
+    4402,
+    7477,
+    312,
+    9016,
+    8506,
+    5436,
+    2877,
+    4414,
+    7484,
+    13631,
+    833,
+    12097,
+    8515,
+    11078,
+    10055,
+    328,
+    4938,
+    1867,
+    335,
+    5972,
+    7511,
+    1882,
+    12634,
+    11616,
+    10083,
+    4968,
+    7018,
+    3436,
+    8558,
+    4976,
+    8049,
+    8050,
+    5491,
+    2933,
+    3959,
+    3451,
+    6019,
+    10630,
+    3976,
+    9614,
+    2959,
+    2960,
+    11153,
+    4501,
+    9625,
+    10141,
+    10145,
+    2980,
+    10663,
+    1960,
+    9129,
+    13226,
+    2475,
+    430,
+    5550,
+    4529,
+    4534,
+    951,
+    956,
+    8637,
+    5054,
+    6591,
+    8645,
+    12742,
+    13253,
+    5576,
+    9161,
+    9674,
+    10697,
+    5071,
+    7127,
+    13783,
+    6105,
+    7135,
+    482,
+    3044,
+    486,
+    9704,
+    2537,
+    11242,
+    12780,
+    11760,
+    1522,
+    8179,
+    8690,
+    5109,
+    11765,
+    8184,
+    12794
+  ]
+}

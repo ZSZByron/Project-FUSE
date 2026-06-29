@@ -15,11 +15,11 @@ class MTLBertModel(BertPreTrainedModel):
 
     架构：
         BERT-base-chinese (共享编码器)
-        ├── 情感分类头 (6类: angry/fear/happy/neutral/sad/surprise)
-        └── 意图分类头 (4类: 观点/建议/资讯/表达)
+        ├── 情感分类头 (3类: 正面/中性/负面)
+        └── 意图分类头 (4类: 投诉/咨询/建议/表扬)
     """
 
-    def __init__(self, config, num_emotions: int = 6, num_intents: int = 4, vocab_size: Optional[int] = None,
+    def __init__(self, config, num_emotions: int = 3, num_intents: int = 4, vocab_size: Optional[int] = None,
                  classifier_dropout: float = 0.2, bert_dropout: float = 0.1):
         """
         Args:

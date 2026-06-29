@@ -10,17 +10,16 @@ thresholds:
   other_threshold: 0.4
 
 conflict_pairs:
-  # Sarcasm conflicts: "negative" emotion + "praise" OR "positive" emotion + "complaint"
+  # Sarcasm conflicts: "负面" emotion + "表扬" OR "正面" emotion + "投诉"
   sarcasm:
-    - ["angry", "表扬"]
-    - ["angry", "咨询"]
-    - ["fear", "表扬"]
-    - ["sad", "表扬"]
-    - ["happy", "投诉"]
+    - ["负面", "表扬"]
+    - ["负面", "咨询"]
+    - ["正面", "投诉"]
+    - ["正面", "咨询"]
 
-  # High-risk fuzzy states: neutral emotion + complaint intent = needs business verification
+  # High-risk fuzzy states: 中性 emotion + 投诉 intent = needs business verification
   high_risk_fuzzy:
-    - ["neutral", "投诉"]
+    - ["中性", "投诉"]
 
 # Self-domain intents: expression-type intents = hit the Silence Law
 self_domain_intents:

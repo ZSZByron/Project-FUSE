@@ -57,7 +57,8 @@ class StateMatcher:
         with open(label_maps_path, 'r', encoding='utf-8') as f:
             self.label_maps = json.load(f)
 
-        self.fine2coarse_emotion = self.label_maps['fine2coarse_emotion']
+        # M1 now outputs coarse-grained emotions directly (正面/中性/负面)
+        # No fine2coarse mapping needed for emotions
         self.fine2coarse_intent = self.label_maps['fine2coarse_intent']
         self.state_matrix = self.label_maps['state_matrix']
 
@@ -83,7 +84,7 @@ class StateMatcher:
 
         输入：
             prob_dict = {
-                "emotion": {"angry": 0.8, "neutral": 0.2, ...},
+                "emotion": {"正面": 0.8, "中性": 0.2, "负面": 0.1},
                 "intent": {"投诉": 0.7, "咨询": 0.1, "建议": 0.1, "表扬": 0.1}
             }
 
@@ -172,7 +173,8 @@ class StateMatcher:
         top_intent = max(prob_dict["intent"], key=prob_dict["intent"].get)  # 取概率最高的意图
 
         # 根据第一层结果，修正最终状态
-        final_coarse_emotion = self.fine2coarse_emotion[top_emotion]  # 将细粒度情感映射为粗粒度
+        # M1 now outputs coarse emotions directly - use top_emotion as-is
+        final_coarse_emotion = top_emotion  # 粗粒度情感直接使用
         # 粗粒度模式下，top_intent 已经是粗粒度，直接使用
         final_coarse_intent = top_intent  # 粗粒度意图直接使用，不再映射
 
@@ -220,47 +222,46 @@ class StateMatcher:
 
 
 if __name__ == "__main__":
-    # 测试 StateMatcher
-    print("Testing StateMatcher...")
+    # 测试 StateMatcher (粗粒度模式)
+    print("Testing StateMatcher (coarse-grained)...")
 
     matcher = StateMatcher("configs/label_maps.json")  # 创建匹配器实例，加载标签映射
 
-    # 测试案例1：明确业务域（angry + 观点-抱怨）
+    # 测试案例1：明确业务域（负面 + 投诉）
     prob_dict1 = {
-        "emotion": {"angry": 0.8, "neutral": 0.1, "sad": 0.1},  # 愤怒情绪概率最高
-        "intent": {"观点-抱怨": 0.7, "观点-指责": 0.2, "资讯-分享": 0.1}  # 抱怨意图概率最高
+        "emotion": {"负面": 0.8, "中性": 0.1, "正面": 0.1},  # 负面情绪概率最高
+        "intent": {"投诉": 0.7, "咨询": 0.2, "建议": 0.1}  # 投诉意图概率最高
     }
     route1, rule_id1 = matcher.match(prob_dict1)  # 执行两段式匹配
     print(f"Test 1 - Direct: route={route1}, rule_id={rule_id1}")
     assert route1 == "direct"  # 断言：应为直通路径
     assert rule_id1 == 2  # 投诉,负面
 
-    # 测试案例2：冲突反讽态（angry + 观点-赞扬）
+    # 测试案例2：冲突反讽态（负面 + 表扬）
     prob_dict2 = {
-        "emotion": {"angry": 0.7, "neutral": 0.2, "sad": 0.1},  # 愤怒情绪
-        "intent": {"观点-赞扬": 0.6, "资讯-分享": 0.3, "观点-指责": 0.1}  # 赞扬意图，与愤怒冲突
+        "emotion": {"负面": 0.7, "中性": 0.2, "正面": 0.1},  # 负面情绪
+        "intent": {"表扬": 0.6, "咨询": 0.3, "投诉": 0.1}  # 表扬意图，与负面冲突
     }
     route2, rule_id2 = matcher.match(prob_dict2)  # 执行两段式匹配
     print(f"Test 2 - Sarcasm: route={route2}, rule_id={rule_id2}")
     assert route2 == "verify_sarcasm"  # 断言：应进入反讽验证
 
-    # 测试案例3：高危模糊态（neutral + 观点-指责）
+    # 测试案例3：高危模糊态（中性 + 投诉）
     prob_dict3 = {
-        "emotion": {"neutral": 0.6, "angry": 0.2, "sad": 0.2},  # 中性情感
-        "intent": {"观点-指责": 0.7, "观点-批评": 0.2, "资讯-分享": 0.1}  # 指责意图
+        "emotion": {"中性": 0.6, "负面": 0.2, "正面": 0.2},  # 中性情感
+        "intent": {"投诉": 0.7, "咨询": 0.2, "建议": 0.1}  # 投诉意图
     }
     route3, rule_id3 = matcher.match(prob_dict3)  # 执行两段式匹配
     print(f"Test 3 - Biz verify: route={route3}, rule_id={rule_id3}")
     assert route3 == "verify_biz"  # 断言：应进入主体验证
 
-    # 测试案例4：自我域（happy + 表达-抒发）
+    # 测试案例4：低置信度拦截
     prob_dict4 = {
-        "emotion": {"happy": 0.7, "neutral": 0.2, "sad": 0.1},  # 开心情绪
-        "intent": {"表达-抒发": 0.8, "表达-吐槽": 0.1, "观点-赞扬": 0.1}  # 表达类意图
+        "emotion": {"中性": 0.4, "负面": 0.3, "正面": 0.3},  # 所有情绪概率较低
+        "intent": {"投诉": 0.35, "咨询": 0.3, "建议": 0.35}  # 所有意图概率低于other_threshold
     }
     route4, rule_id4 = matcher.match(prob_dict4)  # 执行两段式匹配
-    print(f"Test 4 - Silent: route={route4}, rule_id={rule_id4}")
-    assert route4 == "silent"  # 断言：应进入静默法则
-    assert rule_id4 == 13  # 其它,中性
+    print(f"Test 4 - Other intercept: route={route4}, rule_id={rule_id4}")
+    assert route4 == "other_intercept"  # 断言：应进入其它拦截
 
     print("[PASS] All tests passed!")

@@ -1,0 +1,22 @@
+# M3 Cognitive Layer Configuration
+# Configuration for context enrichment, intent decomposition, and emotion trend analysis
+
+# Label maps path (唯一标签映射源)
+label_maps_path: configs/label_maps.json
+
+# Window and memory settings
+window_size: 10
+max_sessions: 1000
+
+# LLM settings
+llm_timeout: 30.0
+llm_model: glm-4-flash
+llm_temperature: 0.1
+
+# Module enable/disable flags
+enable_context: true
+enable_intent_decomposition: true
+enable_emotion_trend_analysis: true
+
+# Version
+version: "1.0"

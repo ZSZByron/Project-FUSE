@@ -1,0 +1,141 @@
+{
+  "summary": {
+    "sarcasm": {
+      "total": 5,
+      "triggered": 5
+    },
+    "biz": {
+      "total": 3,
+      "triggered": 3
+    },
+    "silent": {
+      "total": 3,
+      "triggered": 3
+    },
+    "pipeline": {
+      "complete": 1,
+      "incomplete": 0
+    }
+  },
+  "detailed_results": [
+    {
+      "test_type": "sarcasm_mock",
+      "case_id": 1,
+      "emotion": "angry",
+      "intent": "观点-赞扬",
+      "route": "verify_sarcasm",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "sarcasm_mock",
+      "case_id": 2,
+      "emotion": "angry",
+      "intent": "资讯-分享",
+      "route": "verify_sarcasm",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "sarcasm_mock",
+      "case_id": 3,
+      "emotion": "sad",
+      "intent": "观点-赞扬",
+      "route": "verify_sarcasm",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "sarcasm_mock",
+      "case_id": 4,
+      "emotion": "happy",
+      "intent": "观点-指责",
+      "route": "verify_sarcasm",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "sarcasm_mock",
+      "case_id": 5,
+      "emotion": "happy",
+      "intent": "观点-批评",
+      "route": "verify_sarcasm",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "biz_mock",
+      "case_id": 1,
+      "emotion": "neutral",
+      "intent": "观点-指责",
+      "route": "verify_biz",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "biz_mock",
+      "case_id": 2,
+      "emotion": "neutral",
+      "intent": "观点-批评",
+      "route": "verify_biz",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "biz_mock",
+      "case_id": 3,
+      "emotion": "neutral",
+      "intent": "观点-抱怨",
+      "route": "verify_biz",
+      "rule_id": "N/A",
+      "triggered_verify": true
+    },
+    {
+      "test_type": "silent_mock",
+      "case_id": 1,
+      "emotion": "happy",
+      "intent": "表达-抒发",
+      "route": "silent",
+      "rule_id": "N/A",
+      "triggered_silent": true
+    },
+    {
+      "test_type": "silent_mock",
+      "case_id": 2,
+      "emotion": "sad",
+      "intent": "表达-吐槽",
+      "route": "silent",
+      "rule_id": "N/A",
+      "triggered_silent": true
+    },
+    {
+      "test_type": "silent_mock",
+      "case_id": 3,
+      "emotion": "surprise",
+      "intent": "表达-调侃",
+      "route": "silent",
+      "rule_id": "N/A",
+      "triggered_silent": true
+    },
+    {
+      "test_type": "pipeline",
+      "text": "你们这个产品太烂了，根本用不了！",
+      "route": "direct",
+      "rule_id": 2,
+      "pipeline_complete": true
+    },
+    {
+      "test_type": "200_sample",
+      "total_samples": 200,
+      "route_distribution": {
+        "direct": 91,
+        "verify_sarcasm": 0,
+        "verify_biz": 5,
+        "silent": 104,
+        "unknown": 0
+      },
+      "verify_routes_count": 5,
+      "verification_pass": true
+    }
+  ]
+}

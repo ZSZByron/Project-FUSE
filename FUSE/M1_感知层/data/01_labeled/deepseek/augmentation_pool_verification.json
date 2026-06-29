@@ -1,0 +1,16 @@
+{
+  "total_records": 37,
+  "malformed": 0,
+  "duplicates": 0,
+  "intent_distribution": {
+    "建议-呼吁": 3,
+    "观点-批评": 16,
+    "资讯-求证": 1,
+    "观点-指责": 17
+  },
+  "emotion_distribution": {
+    "neutral": 4,
+    "angry": 33
+  },
+  "status": "PASSED"
+}

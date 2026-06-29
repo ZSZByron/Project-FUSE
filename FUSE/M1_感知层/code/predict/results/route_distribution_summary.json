@@ -1,0 +1,12 @@
+{
+  "total_samples": 200,
+  "route_counts": {
+    "silent": 104,
+    "direct": 91,
+    "verify_biz": 5
+  },
+  "verify_sarcasm_count": 0,
+  "verify_biz_count": 5,
+  "total_verify_routes": 5,
+  "improved": true
+}

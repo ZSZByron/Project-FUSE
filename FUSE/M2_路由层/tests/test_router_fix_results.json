@@ -1,0 +1,160 @@
+{
+  "summary": {
+    "total": 14,
+    "passed": 11,
+    "groups": {
+      "sarcasm": {
+        "total": 5,
+        "passed": 5
+      },
+      "biz_ambiguity": {
+        "total": 3,
+        "passed": 3
+      },
+      "silent": {
+        "total": 3,
+        "passed": 2
+      },
+      "fallback": {
+        "total": 1,
+        "passed": 0
+      },
+      "pipeline": {
+        "total": 1,
+        "passed": 1
+      },
+      "distribution": {
+        "total": 1,
+        "passed": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "test_group": "sarcasm",
+      "case_id": 1,
+      "text": "这服务真是绝了，给你们点赞",
+      "mock_emotion": "angry",
+      "mock_intent": "观点-赞扬",
+      "route": "verify_sarcasm",
+      "passed": true
+    },
+    {
+      "test_group": "sarcasm",
+      "case_id": 2,
+      "text": "哇，你们这产品太棒了，让我重启了十次",
+      "mock_emotion": "angry",
+      "mock_intent": "资讯-分享",
+      "route": "verify_sarcasm",
+      "passed": true
+    },
+    {
+      "test_group": "sarcasm",
+      "case_id": 3,
+      "text": "太感谢了，等了三天才回复，真贴心",
+      "mock_emotion": "sad",
+      "mock_intent": "观点-赞扬",
+      "route": "verify_sarcasm",
+      "passed": true
+    },
+    {
+      "test_group": "sarcasm",
+      "case_id": 4,
+      "text": "今天天气真好，出去走走心情不错",
+      "mock_emotion": "happy",
+      "mock_intent": "观点-指责",
+      "route": "verify_sarcasm",
+      "passed": true
+    },
+    {
+      "test_group": "sarcasm",
+      "case_id": 5,
+      "text": "厉害啊，一个问题修了五遍还是坏的",
+      "mock_emotion": "happy",
+      "mock_intent": "观点-抱怨",
+      "route": "verify_sarcasm",
+      "passed": true
+    },
+    {
+      "test_group": "biz_ambiguity",
+      "case_id": 6,
+      "text": "这个问题你怎么看",
+      "mock_emotion": "neutral",
+      "mock_intent": "观点-指责",
+      "route": "verify_biz",
+      "passed": true
+    },
+    {
+      "test_group": "biz_ambiguity",
+      "case_id": 7,
+      "text": "一般来说是这样吗",
+      "mock_emotion": "neutral",
+      "mock_intent": "观点-批评",
+      "route": "verify_biz",
+      "passed": true
+    },
+    {
+      "test_group": "biz_ambiguity",
+      "case_id": 8,
+      "text": "有人说是这样，有人说是那样",
+      "mock_emotion": "neutral",
+      "mock_intent": "观点-抱怨",
+      "route": "verify_biz",
+      "passed": true
+    },
+    {
+      "test_group": "silent",
+      "case_id": 9,
+      "text": "今天天气真好，心情不错",
+      "mock_emotion": "happy",
+      "mock_intent": "表达-抒发",
+      "route": "silent",
+      "passed": true
+    },
+    {
+      "test_group": "silent",
+      "case_id": 10,
+      "text": "哎，最近压力好大，想发泄一下",
+      "mock_emotion": "sad",
+      "mock_intent": "表达-发泄",
+      "route": "direct",
+      "passed": false
+    },
+    {
+      "test_group": "silent",
+      "case_id": 11,
+      "text": "这事儿太搞笑了，吐槽一下",
+      "mock_emotion": "neutral",
+      "mock_intent": "表达-吐槽",
+      "route": "silent",
+      "passed": true
+    },
+    {
+      "test_group": "fallback",
+      "case_id": 12,
+      "text": "这是一个需要LLM验证的复杂文本",
+      "response": "[Mock Response] 基于 Prompt 生成的响应。你是一个专业的客服助手。请根据以下法则处理用户评论。\n\n**法则**：【通用法则】根据用户意图和情感，提供适当响应\n\n**用户评论**：这是一个需要LLM验证的复杂文本\n\n请按照法则要求，生成适当的响...",
+      "passed": false
+    },
+    {
+      "test_group": "pipeline",
+      "case_id": 13,
+      "text": "你们这个产品太差了，根本用不了！",
+      "route": "direct",
+      "rule_id": 2,
+      "passed": true
+    },
+    {
+      "test_group": "distribution",
+      "case_id": 14,
+      "route_counts": {
+        "silent": 104,
+        "direct": 96
+      },
+      "verify_sarcasm_count": 0,
+      "verify_biz_count": 0,
+      "total_verify": 0,
+      "passed": false
+    }
+  ]
+}

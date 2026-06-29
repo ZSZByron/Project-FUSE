@@ -1,0 +1,5 @@
+{"数据编号": "001", "text": "这个产品质量太差了，根本不能用", "emotion_id": 0, "intent_id": 4, "state_id": 0}
+{"数据编号": "002", "text": "服务态度很好，问题解决得很快", "emotion_id": 2, "intent_id": 3, "state_id": 1}
+{"数据编号": "003", "text": "价格还可以，但是配送太慢了", "emotion_id": 3, "intent_id": 0, "state_id": 2}
+{"数据编号": "004", "text": "完全不懂客服在说什么，太失望了", "emotion_id": 0, "intent_id": 5, "state_id": 3}
+{"数据编号": "005", "text": "感谢客服的耐心解答，很有帮助", "emotion_id": 2, "intent_id": 2, "state_id": 4}

@@ -1,0 +1,1005 @@
+{
+  "results": [
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "极短文本，表达认可和赞赏"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述个人困境，表达不满"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述个人困境，表达不被理解的疲惫感"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述领导带来的困扰，表达不满，但无明确指责对象"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 8,
+      "reasoning": "用户提出疑问，寻求对自身困惑的解释。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 10,
+      "reasoning": "纯粹的情绪爆发，无具体对象或事件"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "转述新闻报道，分享具体事件信息"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享宝宝认机器人名字的个人经历"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "重复'可怕'表达强烈情绪，无具体信息或观点，纯粹情绪宣泄。"
+    },
+    {
+      "label": "建议-呼吁",
+      "confidence": 8,
+      "reasoning": "号召大家预定，具有群体行动性"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享预防小贴士，传递信息"
+    },
+    {
+      "label": "表达-调侃",
+      "confidence": 8,
+      "reasoning": "轻松自嘲的语气，表达意外和困惑，无负面情绪"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "描述个人观察到的场景，分享经历"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享关于辅助符号与GB4728图形一致的规定信息。"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 8,
+      "reasoning": "转发并作揖，表达对王广发主任的敬意和赞扬"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达内心恐惧情绪，无具体事件或对象"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享养生食谱的制作方法，属于传递信息"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 9,
+      "reasoning": "批评媒体制造恐慌，有明确批评对象（媒体）和现象。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享关于美国机场管理的信息，无主观判断或情绪表达。"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 9,
+      "reasoning": "用户描述梦境后提出疑问，寻求解释，属于提问。"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述个人困境（主机老旧、折腾），表达不满，无指责对象"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "纯情绪爆发，大量重复的'哈'，无具体信息或观点"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述个人因枕头不适导致难受的困境，属于抱怨"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "明确表达对演员演技、剧集等的正面评价和期待"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享听说到的信息，并表达个人打算"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "纯粹的情绪表达，无具体事件或对象"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 10,
+      "reasoning": "明确表达对老师和同学的正面评价"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享水利工程开工的客观信息"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "转发他人评论，分享个人感受"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述个人购物困境，表达不满和抓狂情绪"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历，描述差点误车的详细过程"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述个人办事麻烦的困境，表达不满"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享对音乐人的描述，传递信息"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "转述他人经历，分享个人行程和健康信息"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 8,
+      "reasoning": "提出具体问题，寻求答案"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人家教经历和心路历程，属于讲述个人故事。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享关于沙特宗教和社会现象的信息，带有思考表情，属于传递资讯。"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头明确指向博主，要求其停止多嘴"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "情绪爆发，大量感叹号，无具体批评对象，纯粹发泄愤怒"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历，告诉别人自己之前吃巧克力的方式错了。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人感悟和经历，告诉别人一个道理。"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 8,
+      "reasoning": "用反讽语气表达对设想的恐惧和不满"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "纯表情符号表达悲伤情绪，无具体信息或观点"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "大量感叹号，纯粹情绪爆发，无具体信息或观点。"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述个人疲劳和不满，属于困境描述型抱怨"
+    },
+    {
+      "label": "建议-建议",
+      "confidence": 8,
+      "reasoning": "提醒大家注意人身安全，属于具体建议"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "纯粹的情绪宣泄，伴随感叹和表情符号，无具体事件描述"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 8,
+      "reasoning": "用夸张和幽默方式表达对水母的恐惧，带有自嘲和调侃语气"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人经历和担忧，描述朋友婚礼习俗及自身感受，属于传递信息。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享话题标签，传递信息"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 8,
+      "reasoning": "用夸张语气表达对饭价的不满，带有幽默感"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人经历，告诉别人发生了什么事"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "简短的情绪表达，无具体事件或对象"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人饮食经历，描述自己吃了什么"
+    },
+    {
+      "label": "表达-调侃",
+      "confidence": 8,
+      "reasoning": "自嘲式轻松表达，无负面情绪"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人在无限流小说中的经历和设定"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头明确指向具体的人，表达不满和指责。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享一个关于本田拆车视频的信息，属于传递见闻。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享对剧情发展的个人观察和感受"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "表达对某事的惊叹和赞赏，属于正面评价。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人梦境经历，描述具体事件"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "纯粹的情绪爆发，大量感叹号，表达加油鼓励"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 8,
+      "reasoning": "表达对陪伴的感谢和认可，属于正面评价。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达失败后的情绪宣泄和感慨，无具体对象或建议"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "描述个人状态，情绪化表达，无具体事件或对象"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 8,
+      "reasoning": "用'什么鬼'和'可怜'表达讽刺，有幽默感"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享医学信息，无主观评价或情绪"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "大量问号和感叹号，表达震惊情绪，无具体信息或观点"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历和感受，并附上链接，属于分享类。"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 8,
+      "reasoning": "对广西防疫措施慢半拍表示不满，批评对象是现象"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享话题标签，传递信息"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达沮丧情绪，无具体对象或事件描述"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "情绪爆发，重复强调伤心，大量感叹号和表情符号，核心是宣泄情绪"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述产后皮肤敏感的个人困境，表达不满和折磨"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人见闻，描述事件"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述游戏改版后的困境和不满，重点在个人体验"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "情绪爆发，感叹号多，表达恐惧，无具体对象"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述个人对身材的困扰和不满，属于困境描述型"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 10,
+      "reasoning": "文本描述武汉和孝感两地人员的敬业精神，表达正面评价和赞赏。"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "表达对体测的困扰和不满，描述个人困境"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "情绪化表达不满，有粗口和发泄语气"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享关于美元指数与全球危机的历史关联及近期事件的分析"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "转发官方声明，传递信息，无主观判断"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 9,
+      "reasoning": "提出具体问题，寻求原因解释"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 9,
+      "reasoning": "用户提出具体问题'我该怎么办'，寻求解决方案。"
+    },
+    {
+      "label": "建议-呼吁",
+      "confidence": 9,
+      "reasoning": "号召大家戴口罩、做好防护，面向群体行动。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "情绪化表达，重复感叹号，核心是宣泄对寒冷天气的感受"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "描述个人痛苦感受，情绪宣泄，无具体批评对象"
+    },
+    {
+      "label": "建议-建议",
+      "confidence": 9,
+      "reasoning": "提出具体建议，提醒对方戴口罩"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享关于甲虫习性的知识信息"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达情绪状态，无具体事件或对象"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "纯粹情绪爆发，粗口和愤怒宣泄，无具体批评对象"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "极短文本，表达认可和赞赏"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "纯粹的情感表达，描述对雪和冬天的喜爱，没有具体事件或观点判断。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "强烈情绪宣泄，感叹号多，核心是表达痛苦和失望，而非传递信息或指责具体对象。"
+    },
+    {
+      "label": "建议-建议",
+      "confidence": 8,
+      "reasoning": "提醒自己或他人不要第三次考四级，属于具体建议"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人梦境经历"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达恐惧和孤独的情绪，无具体事件或对象"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达内心恐惧、孤独和成长感慨，情绪化但无具体事件或批评对象。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人开车经历和感受"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人梦境经历，描述具体事件"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 9,
+      "reasoning": "反讽语气，用对比手法表达不满"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头指向具体的人，要求其负责"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "转述新闻事件，传递信息，无主观评价或情绪宣泄。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "情绪化表达等待的焦虑和失望，无具体对象，属于情绪宣泄。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "重复句式表达强烈情绪，无具体对象或建议，纯粹情绪宣泄。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达个人情绪状态，无具体事件或对象"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享历史事实，无主观判断或情绪"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 10,
+      "reasoning": "纯粹情绪爆发，大量感叹号和粗口，无具体对象或技巧"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 8,
+      "reasoning": "批评网络暴力现象，有明确批评对象（网络暴力行为）"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 8,
+      "reasoning": "用'呃呀'表达对黑白版报纸的意外和不满，带有讽刺意味"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述个人身体敏感带来的困扰和辛苦，属于困境描述型抱怨。"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述对天气过多的不满，属于个人困境描述"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享一个关于充电宝安全问题的信息，属于传递见闻。"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 8,
+      "reasoning": "表达正面评价和承诺，属于对自身服务态度的认可。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达恐慌和害怕的情绪，没有具体事件或对象，属于情绪宣泄。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享关于索引访问的知识点"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享食谱做法，属于传递信息"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述个人困境（下雨影响母亲来访），表达不满"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "描述个人情绪状态，侧重感受而非具体事件"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人乘坐飞机的经历和感受，属于讲述一件事。"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 9,
+      "reasoning": "用户提出读音疑问，寻求正确答案"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述个人困境和不满，表达对工作压力的烦恼"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享与父亲的对话经历，传递个人日常事件"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人感悟或哲理，属于传递信息。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 10,
+      "reasoning": "简短的情绪宣泄，无具体事件或对象"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 8,
+      "reasoning": "提出疑问，寻求关于非典记忆缺失的原因"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 8,
+      "reasoning": "对教育现状表示不满，有明确批评对象（教育问题）"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享个人见闻和观察，描述一棵树的反季节现象。"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达思念和轻微伤感，属于情绪抒发"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人经历，描述遇到扒手的过程和特征"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享他人经历，传递信息"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享个人微博阅读量的经历"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 9,
+      "reasoning": "提出两个具体问题，寻求答案"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享法规信息，无主观判断或情绪"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头指向瞒报者，要求负责"
+    },
+    {
+      "label": "表达-调侃",
+      "confidence": 8,
+      "reasoning": "自嘲式表达，语气轻松，无负面情绪"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "情绪化表达，使用表情和感叹，无具体事件或判断"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享新闻链接，传递信息"
+    },
+    {
+      "label": "建议-呼吁",
+      "confidence": 9,
+      "reasoning": "号召福建采取行动，具有社会性呼吁特征"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头指向具体责任方（有些人、不作为）"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "转发他人评论，分享对疫情数据的惊讶和看法"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 8,
+      "reasoning": "核心是寻求帮助，属于提问类"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享诗歌背景和个人感悟，传递信息"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享天猫国际双11成交数据，传递信息"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达对朋友病情的担忧和无力感，情绪强烈但无具体批评对象。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历和感受，讲述克服恐惧学游泳的故事。"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 9,
+      "reasoning": "用夸张语气描述私家车在单位门口练倒车入库，带有讽刺挖苦"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "转发表达支持与祝福，属于正面评价"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 8,
+      "reasoning": "矛头明确指向老师，表达不满和指责"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头指向具体责任方（不作为的人），要求负责"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 8,
+      "reasoning": "对电动车安全性提出批评，有具体不满对象（电动车、比亚迪）"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历和感受，描述朋友圈初雪和自身状态"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达强烈情绪崩溃，无具体对象或技巧"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 7,
+      "reasoning": "表达愿望，情绪化，无具体信息或观点"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "纯表情符号表达不适，无具体信息或观点"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 8,
+      "reasoning": "描述个人困境，表达不满"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 10,
+      "reasoning": "大量粗口和情绪爆发，无具体批评对象，纯粹宣泄愤怒"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 9,
+      "reasoning": "用对比和夸张手法表达对客户的不满，带有讽刺挖苦语气"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享个人历史经历，传递信息"
+    },
+    {
+      "label": "资讯-求证",
+      "confidence": 8,
+      "reasoning": "对报道数字真实性表示怀疑，要求核实"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头明确指向广电总局，表达不满并要求负责"
+    },
+    {
+      "label": "资讯-提问",
+      "confidence": 8,
+      "reasoning": "提出疑问，寻求他人看法"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "纯表情符号，无具体信息，归为分享"
+    },
+    {
+      "label": "建议-呼吁",
+      "confidence": 9,
+      "reasoning": "号召大家做好防护措施，具有社会性呼吁性质"
+    },
+    {
+      "label": "表达-调侃",
+      "confidence": 8,
+      "reasoning": "轻松语气，自嘲式表达，无负面情绪"
+    },
+    {
+      "label": "表达-吐槽",
+      "confidence": 8,
+      "reasoning": "用夸张手法表达对数学题的不满，带有幽默感"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达开心情绪，无具体事件分享或评价"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达焦虑情绪，无具体事件或对象"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "转述网友爆料，传递一则新闻事件"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达对精神世界影响情绪的感悟，属于情绪化表达，无具体事件或对象。"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "转发致敬医护人员，表达赞赏和支持"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "直接表达恐惧和后怕情绪，无具体批评对象或修辞技巧。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享协会章程内容，传递信息"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "情绪爆发，重复'冲走'和感叹号，描述愤怒状态，无具体指责对象"
+    },
+    {
+      "label": "建议-呼吁",
+      "confidence": 9,
+      "reasoning": "号召大家戴口罩、洗手，强调防护，面向群体行动"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历，描述哄孩子睡觉的过程"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "情绪爆发，强调自己脾气好但隐含愤怒，感叹号多"
+    },
+    {
+      "label": "观点-抱怨",
+      "confidence": 9,
+      "reasoning": "描述个人生活困境，表达不满，无明确指责对象"
+    },
+    {
+      "label": "建议-呼吁",
+      "confidence": 10,
+      "reasoning": "号召大家共同行动，具有社会性"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历和感受，描述收到邮件及反应"
+    },
+    {
+      "label": "表达-调侃",
+      "confidence": 8,
+      "reasoning": "轻松自嘲的语气，无负面情绪，属于调侃。"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 8,
+      "reasoning": "对他人修养和风度提出负面评价，批评虚伪现象。"
+    },
+    {
+      "label": "观点-指责",
+      "confidence": 9,
+      "reasoning": "矛头指向具体的人，指责其光说不做"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 9,
+      "reasoning": "对四叶草粉丝的行为表示不满和批评，批评对象是粉丝群体行为，而非具体个人或机构。"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人经历和期待，描述下雪和堆雪人的场景。"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "表达对医护人员的敬意和支持，属于正面评价"
+    },
+    {
+      "label": "观点-批评",
+      "confidence": 9,
+      "reasoning": "对产品不满，有具体批评对象（真果粒）"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 8,
+      "reasoning": "表达正面祝愿，隐含对生活的认可"
+    },
+    {
+      "label": "建议-呼吁",
+      "confidence": 9,
+      "reasoning": "转发呼吁支援，号召群体行动"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 8,
+      "reasoning": "分享个人经历和感受，描述在列车上看到像陈优的人"
+    },
+    {
+      "label": "资讯-求证",
+      "confidence": 9,
+      "reasoning": "对消息真实性表示怀疑，要求核实"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 9,
+      "reasoning": "情绪爆发型，描述离别悲伤，有感叹词和重复，核心是情感宣泄"
+    },
+    {
+      "label": "建议-建议",
+      "confidence": 9,
+      "reasoning": "提醒注意安全，是具体建议"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 10,
+      "reasoning": "分享新闻事件，传递信息"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "表达支持和祝福，正面评价"
+    },
+    {
+      "label": "表达-抒发",
+      "confidence": 8,
+      "reasoning": "表达对孤独死去的恐惧，属于情绪宣泄，无具体事件或对象。"
+    },
+    {
+      "label": "观点-赞扬",
+      "confidence": 9,
+      "reasoning": "表达正面情感，对他人表示感谢和认可"
+    },
+    {
+      "label": "建议-建议",
+      "confidence": 8,
+      "reasoning": "转发内容包含居家隔离建议，核心是提醒和建议"
+    },
+    {
+      "label": "资讯-分享",
+      "confidence": 9,
+      "reasoning": "分享个人生活经历，描述老公吃了很多饺子。"
+    }
+  ],
+  "next_index": 200
+}

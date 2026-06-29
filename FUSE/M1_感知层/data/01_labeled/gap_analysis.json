@@ -1,0 +1,178 @@
+{
+  "gap_analysis": {
+    "state_0": {
+      "current": 610,
+      "new_labeled": 594,
+      "total": 610,
+      "target": 400,
+      "gap": 0,
+      "coarse_intent": "正面",
+      "coarse_emotion": "投诉"
+    },
+    "state_1": {
+      "current": 1969,
+      "new_labeled": 1593,
+      "total": 1969,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "中性",
+      "coarse_emotion": "投诉"
+    },
+    "state_2": {
+      "current": 11977,
+      "new_labeled": 11480,
+      "total": 11977,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "负面",
+      "coarse_emotion": "投诉"
+    },
+    "state_3": {
+      "current": 3576,
+      "new_labeled": 3327,
+      "total": 3576,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "正面",
+      "coarse_emotion": "咨询"
+    },
+    "state_4": {
+      "current": 8290,
+      "new_labeled": 7886,
+      "total": 8290,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "中性",
+      "coarse_emotion": "咨询"
+    },
+    "state_5": {
+      "current": 4288,
+      "new_labeled": 3997,
+      "total": 4288,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "负面",
+      "coarse_emotion": "咨询"
+    },
+    "state_6": {
+      "current": 1204,
+      "new_labeled": 1091,
+      "total": 1204,
+      "target": 400,
+      "gap": 0,
+      "coarse_intent": "正面",
+      "coarse_emotion": "建议"
+    },
+    "state_7": {
+      "current": 882,
+      "new_labeled": 594,
+      "total": 882,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "中性",
+      "coarse_emotion": "建议"
+    },
+    "state_8": {
+      "current": 1087,
+      "new_labeled": 928,
+      "total": 1087,
+      "target": 400,
+      "gap": 0,
+      "coarse_intent": "负面",
+      "coarse_emotion": "建议"
+    },
+    "state_9": {
+      "current": 4911,
+      "new_labeled": 4598,
+      "total": 4911,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "正面",
+      "coarse_emotion": "表扬"
+    },
+    "state_10": {
+      "current": 655,
+      "new_labeled": 427,
+      "total": 655,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "中性",
+      "coarse_emotion": "表扬"
+    },
+    "state_11": {
+      "current": 534,
+      "new_labeled": 518,
+      "total": 534,
+      "target": 400,
+      "gap": 0,
+      "coarse_intent": "负面",
+      "coarse_emotion": "表扬"
+    },
+    "state_12": {
+      "current": 74,
+      "new_labeled": 0,
+      "total": 74,
+      "target": 300,
+      "gap": 226,
+      "coarse_intent": "正面",
+      "coarse_emotion": "其它"
+    },
+    "state_13": {
+      "current": 92,
+      "new_labeled": 0,
+      "total": 92,
+      "target": 400,
+      "gap": 308,
+      "coarse_intent": "中性",
+      "coarse_emotion": "其它"
+    },
+    "state_14": {
+      "current": 314,
+      "new_labeled": 0,
+      "total": 314,
+      "target": 300,
+      "gap": 0,
+      "coarse_intent": "负面",
+      "coarse_emotion": "其它"
+    }
+  },
+  "gap_matrix": {
+    "投诉": {
+      "正面": 0,
+      "中性": 0,
+      "负面": 0
+    },
+    "咨询": {
+      "正面": 0,
+      "中性": 0,
+      "负面": 0
+    },
+    "建议": {
+      "正面": 0,
+      "中性": 0,
+      "负面": 0
+    },
+    "表扬": {
+      "正面": 0,
+      "中性": 0,
+      "负面": 0
+    },
+    "其它": {
+      "正面": 226,
+      "中性": 308,
+      "负面": 0
+    }
+  },
+  "total_gap": 534,
+  "rare_states": [
+    "0",
+    "6",
+    "8",
+    "11",
+    "13"
+  ],
+  "target_distribution": {
+    "rare_states": 400,
+    "regular_states": 300
+  }
+}

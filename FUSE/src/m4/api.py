@@ -32,7 +32,7 @@ load_dotenv()
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Initialize orchestrator singleton on startup."""
-    config = M4Config.from_yaml("configs/m4_config.yaml")
+    config = M4Config.from_yaml("src/shared/m4_config.yaml")
     app.state.orchestrator = PipelineOrchestrator(config)
     app.state.config = config
     yield

@@ -28,7 +28,7 @@ class RuleEngine:
 
 请按照法则要求，生成适当的响应。"""
 
-    def __init__(self, rules_path: str = "rules.yaml"):
+    def __init__(self, rules_path: str = "src/shared/rules.yaml"):
         """
         Initialize RuleEngine with rule library from YAML file.
 

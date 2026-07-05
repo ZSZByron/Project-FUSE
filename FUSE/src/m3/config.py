@@ -138,7 +138,7 @@ class M3Config:
 
         # Extract values with defaults if keys are missing
         return cls(
-            label_maps_path=data.get('label_maps_path', 'configs/label_maps.json'),
+            label_maps_path=data.get('label_maps_path', 'src/shared/label_maps.json'),
             window_size=data.get('window_size', 10),
             max_sessions=data.get('max_sessions', 1000),
             llm_timeout=data.get('llm_timeout', 30.0),

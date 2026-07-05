@@ -67,7 +67,7 @@ class StateMatcher:
         self.coarse_emotions = self.label_maps['coarse_emotion_list']
 
         if routing_config_path is None:
-            routing_config_path = os.path.join(os.path.dirname(__file__), 'routing_config.yaml')
+            routing_config_path = os.path.join(os.path.dirname(__file__), '../shared/routing_config.yaml')
 
         self.routing_config = RoutingConfig.from_yaml(routing_config_path)
 

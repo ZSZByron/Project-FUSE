@@ -38,7 +38,7 @@ class M3Config:
         coarse_intent2id: Dict mapping intents to IDs
     """
     # Config file paths
-    label_maps_path: str = "configs/label_maps.json"
+    label_maps_path: str = "../../shared/label_maps.json"
 
     # Window and memory settings
     window_size: int = 10

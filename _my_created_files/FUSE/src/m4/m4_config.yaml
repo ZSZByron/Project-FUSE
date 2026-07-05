@@ -1,0 +1,28 @@
+# M4 Configuration File
+# 路径已修正为实际位置，不使用 configs/ 目录
+
+# label_maps 路径 (相对于 src/m4/)
+label_maps_path: ../shared/label_maps.json
+
+# rules.yaml 路径 (RuleEngine 需要法则库，不是关键词)
+rules_path: ../m2/rules.yaml
+
+# cognitive_config.yaml 路径
+cognitive_config_path: ../m3/cognitive_config.yaml
+
+# banned_keywords.yaml 路径 (ConstitutionDefense 需要的关键词)
+banned_keywords_path: banned_keywords.yaml
+
+# LLM 配置
+llm_timeout: 30.0
+llm_model: glm-4-flash
+llm_temperature: 0.1
+
+# 会话管理
+max_sessions: 1000
+session_ttl: 1800  # 30分钟
+
+# 管道配置
+enable_constitution_defense: true
+enable_context_enrichment: true
+enable_rule_engine: true

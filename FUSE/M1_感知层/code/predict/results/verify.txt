@@ -1,3 +1,0 @@
-Traceback (most recent call last):
-  File "<string>", line 19, in <module>
-UnicodeEncodeError: 'gbk' codec can't encode character '\ufeff' in position 22: illegal multibyte sequence

@@ -1,6 +1,7 @@
 """
 两段式状态匹配器：从概率字典到确定性法则绑定
 """
+import os
 import json
 import yaml
 from typing import Dict, Tuple, Optional, Set, List
@@ -66,8 +67,7 @@ class StateMatcher:
         self.coarse_emotions = self.label_maps['coarse_emotion_list']
 
         if routing_config_path is None:
-            label_maps_dir = Path(label_maps_path).parent
-            routing_config_path = str(label_maps_dir / 'routing_config.yaml')
+            routing_config_path = os.path.join(os.path.dirname(__file__), 'routing_config.yaml')
 
         self.routing_config = RoutingConfig.from_yaml(routing_config_path)
 

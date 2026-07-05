@@ -1,0 +1,1 @@
+# FUSE package initialization

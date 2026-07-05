@@ -2,7 +2,7 @@
 # Configuration for context enrichment, intent decomposition, and emotion trend analysis
 
 # Label maps path (唯一标签映射源)
-label_maps_path: configs/label_maps.json
+label_maps_path: src/shared/label_maps.json
 
 # Window and memory settings
 window_size: 10

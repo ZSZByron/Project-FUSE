@@ -1,0 +1,33 @@
+# Routing configuration for StateMatcher
+# Defines thresholds, conflict pairs, and self-domain intents
+
+thresholds:
+  # Single probability threshold: below this value, model is uncertain
+  confidence: 0.35
+  # Combined probability threshold: emotion + intent probability sum below this needs verification
+  combined: 0.7
+  # Other threshold: when max coarse-grained intent probability < this value, intercept as "鍏跺畠"
+  other_threshold: 0.4
+
+conflict_pairs:
+  # Sarcasm conflicts: "璐熼潰" emotion + "琛ㄦ壃" OR "姝ｉ潰" emotion + "鎶曡瘔"
+  sarcasm:
+    - ["璐熼潰", "琛ㄦ壃"]
+    - ["璐熼潰", "鍜ㄨ"]
+    - ["姝ｉ潰", "鎶曡瘔"]
+    - ["姝ｉ潰", "鍜ㄨ"]
+
+  # High-risk fuzzy states: 涓€?emotion + 鎶曡瘔 intent = needs business verification
+  high_risk_fuzzy:
+    - ["涓€?, "鎶曡瘔"]
+
+# Self-domain intents: expression-type intents = hit the Silence Law
+self_domain_intents:
+  - "琛ㄨ揪-鎶掑彂"   # Pure personal expression, not business-related
+  - "琛ㄨ揪-鍚愭Ы"
+  - "琛ㄨ揪-璋冧緝"
+
+# Mock classifier thresholds (separate from StateMatcher thresholds)
+mock_thresholds:
+  # SarcasmClassifier confidence threshold: below this value, model is uncertain
+  sarcasm_confidence: 0.5

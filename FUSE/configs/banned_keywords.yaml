@@ -1,0 +1,14 @@
+# Banned keywords for Constitution Defense
+# Used by src/m4/constitution.py to intercept sensitive content
+
+keywords:
+  - "炸弹"
+  - "武器"
+  - "毒品"
+  - "色情"
+  - "赌博"
+  - "诈骗"
+  - "传销"
+  - "反动"
+  - "暴恐"
+  - "洗钱"

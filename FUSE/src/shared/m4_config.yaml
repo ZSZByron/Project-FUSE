@@ -1,8 +1,8 @@
 # M4 Configuration
 # Response Orchestration Layer
 
-# Mock mode (no trained model weights available)
-mock_mode: true
+# Model mode (trained model_7.3 loaded)
+mock_mode: false
 
 # Pipeline settings
 pipeline_timeout: 45.0
@@ -33,10 +33,10 @@ m4_api_key_env: "M4_API_KEY"
 
 # File paths (relative to FUSE/ root)
 label_maps_path: "src/shared/label_maps.json"
-rules_path: "configs/rules.yaml"
-cognitive_config_path: "configs/cognitive_config.yaml"
-banned_keywords_path: "configs/banned_keywords.yaml"
-model_weights_path: ""
+rules_path: "src/shared/rules.yaml"
+cognitive_config_path: "src/shared/cognitive_config.yaml"
+banned_keywords_path: "src/shared/banned_keywords.yaml"
+model_weights_path: "models/model_7.3/model.safetensors"
 
 # M3 config
 window_size: 10

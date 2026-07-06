@@ -28,9 +28,9 @@ api_key = os.getenv("DEEPSEEK_API_KEY")
 | 变量名 | 用途 | 使用位置 |
 |--------|------|----------|
 | `DEEPSEEK_API_KEY` | DeepSeek LLM，意图/情感标注 | `FUSE/test_api_response.py`、`test_deepseek_api.py` |
-| `ZHIPU_API_KEY` | 智谱 GLM，意图标注/数据增强 | `FUSE/label_intent.py`、`FUSE/llm_augment.py` |
-| `ALIYUN_OCR_ACCESS_KEY_ID` | 阿里云 OCR | 待接入 |
-| `ALIYUN_OCR_ACCESS_KEY_SECRET` | 阿里云 OCR | 待接入 |
+| `ZHIPU_API_KEY` | 智谱 GLM，意图标注/数据增强/GLM-OCR | `FUSE/label_intent.py`、`FUSE/llm_augment.py`、`FUSE/src/shared/ocr_client.py` |
+| `ALIYUN_OCR_ACCESS_KEY_ID` | 阿里云 OCR（备选，待接入） | 待接入 |
+| `ALIYUN_OCR_ACCESS_KEY_SECRET` | 阿里云 OCR（备选，待接入） | 待接入 |
 | `BAIDU_TRANSLATE_API_KEY` | 百度翻译 | 待接入 |
 | `BAIDU_TRANSLATE_APP_ID` | 百度翻译 | 待接入 |
 | `BAIDU_TRANSLATE_SECRET_KEY` | 百度翻译 | 待接入 |

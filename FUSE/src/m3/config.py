@@ -137,8 +137,14 @@ class M3Config:
             data = yaml.safe_load(f)
 
         # Extract values with defaults if keys are missing
+        # Resolve label_maps_path relative to the YAML file location (not CWD)
+        raw_label_path = data.get('label_maps_path', 'src/shared/label_maps.json')
+        label_maps_resolved = str(
+            Path(yaml_path).resolve().parent.parent.parent / raw_label_path
+        )
+
         return cls(
-            label_maps_path=data.get('label_maps_path', 'src/shared/label_maps.json'),
+            label_maps_path=label_maps_resolved,
             window_size=data.get('window_size', 10),
             max_sessions=data.get('max_sessions', 1000),
             llm_timeout=data.get('llm_timeout', 30.0),

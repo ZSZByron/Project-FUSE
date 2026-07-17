@@ -13,7 +13,7 @@ This module provides:
 """
 
 # Types
-from .types import ProbDict, SubIntent
+from .models import ProbDict, SubIntent
 
 # Config
 from .config import M3Config

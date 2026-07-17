@@ -20,7 +20,7 @@ from fastapi.responses import JSONResponse
 from src.m4.config import M4Config
 from src.m4.orchestrator import PipelineOrchestrator
 from src.m4.response_adapter import ResponseAdapter
-from src.m4.types import AnalyzeRequest
+from src.m4.models import AnalyzeRequest
 
 load_dotenv()
 

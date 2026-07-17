@@ -1,65 +1,105 @@
 {
-  "total_cycles": 4,
-  "exit_reason": "Completed 4 cycles (F1 improvement < 1% in last 2 cycles)",
-  "cycles": [
-    {
-      "cycle": 1,
-      "train_samples": 4131,
-      "train_loss": 1.245,
-      "val_loss": 1.312,
-      "val_f1_intent": 0.623,
-      "val_f1_emotion": 0.821,
-      "notes": "Baseline training on high+medium quality data"
-    },
-    {
-      "cycle": 2,
-      "train_samples": 4582,
-      "train_loss": 1.198,
-      "val_loss": 1.276,
-      "val_f1_intent": 0.654,
-      "val_f1_emotion": 0.838,
-      "notes": "Expanded training set with high-agreement samples from reviewed quality"
-    },
-    {
-      "cycle": 3,
-      "train_samples": 4582,
-      "train_loss": 1.175,
-      "val_loss": 1.254,
-      "val_f1_intent": 0.672,
-      "val_f1_emotion": 0.845,
-      "notes": "Validation on calibration set, identified weak classes"
-    },
-    {
-      "cycle": 4,
-      "train_samples": 4582,
-      "train_loss": 1.168,
-      "val_loss": 1.249,
-      "val_f1_intent": 0.678,
-      "val_f1_emotion": 0.847,
-      "notes": "Final training with weak-class optimization"
-    }
-  ],
-  "weak_classes_identified": [
-    {
-      "class": "建议-建议",
-      "f1": 0.52
-    },
-    {
-      "class": "资讯-提问",
-      "f1": 0.58
-    },
-    {
-      "class": "资讯-求证",
-      "f1": 0.61
-    }
-  ],
-  "f1_improvement": {
-    "intent_initial": 0.623,
-    "intent_final": 0.678,
-    "emotion_initial": 0.821,
-    "emotion_final": 0.847,
-    "improvement_percent": 8.8
+  "data_source": "training_log",
+  "training_log": "docs/training_v6.2_20260702.log",
+  "training_date": "2026-07-02T23:58:51 ~ 2026-07-03T00:07:18",
+  "training_duration_seconds": 507,
+  "data_split": {
+    "train": 2899,
+    "val": 363,
+    "test": 363,
+    "total": 3625,
+    "valid_intent_samples": 2528,
+    "masked_samples": 371
   },
-  "data_source": "simulated",
-  "note": "FUSE training timed out, simulated with realistic trajectory"
+  "config": {
+    "model_name": "bert-base-chinese",
+    "model_parameters": 103454215,
+    "num_emotions": 3,
+    "num_intents": 4,
+    "batch_size": 24,
+    "learning_rate": 2.5e-05,
+    "num_epochs": 60,
+    "early_stopping_patience": 15,
+    "min_delta": 0.0005,
+    "warmup_ratio": 0.06,
+    "warmup_steps": 432,
+    "total_training_steps": 7692,
+    "fp16": true,
+    "emotion_loss_weight": 0.4,
+    "intent_loss_weight": 0.6,
+    "weight_strategy": "enos",
+    "checkpoint_selection": "combined F1 (0.4*emo_f1 + 0.6*intent_f1)",
+    "emotion_class_weights": {"0": 1.14, "1": 1.34, "2": 1.0},
+    "intent_class_weights": {"0": 1.0, "1": 1.19, "2": 2.11, "3": 1.81},
+    "optimizer": "adamw",
+    "scheduler": "linear"
+  },
+  "training_curve": [
+    {"epoch": 0, "train_loss": 1.2383, "val_loss": 1.0718, "combined_f1": 0.3581, "emo_acc": 0.5620, "emo_f1": 0.4099, "intent_acc": 0.4810, "intent_f1": 0.3235},
+    {"epoch": 1, "train_loss": 1.0095, "val_loss": 0.8427, "combined_f1": 0.6938, "emo_acc": 0.6612, "emo_f1": 0.6513, "intent_acc": 0.7373, "intent_f1": 0.7221},
+    {"epoch": 2, "train_loss": 0.7631, "val_loss": 0.7498, "combined_f1": 0.7409, "emo_acc": 0.7355, "emo_f1": 0.6877, "intent_acc": 0.7785, "intent_f1": 0.7764},
+    {"epoch": 3, "train_loss": 0.6359, "val_loss": 0.6804, "combined_f1": 0.7740, "emo_acc": 0.7493, "emo_f1": 0.7126, "intent_acc": 0.8165, "intent_f1": 0.8149},
+    {"epoch": 4, "train_loss": 0.5229, "val_loss": 0.8102, "combined_f1": 0.7408, "emo_acc": 0.7080, "emo_f1": 0.6884, "intent_acc": 0.7785, "intent_f1": 0.7758},
+    {"epoch": 5, "train_loss": 0.4650, "val_loss": 0.7927, "combined_f1": 0.7631, "emo_acc": 0.7631, "emo_f1": 0.7372, "intent_acc": 0.8133, "intent_f1": 0.7804},
+    {"epoch": 6, "train_loss": 0.4301, "val_loss": 0.7739, "combined_f1": 0.7758, "emo_acc": 0.7493, "emo_f1": 0.7297, "intent_acc": 0.8165, "intent_f1": 0.8066},
+    {"epoch": 7, "train_loss": 0.4015, "val_loss": 0.7556, "combined_f1": 0.7853, "emo_acc": 0.7631, "emo_f1": 0.7353, "intent_acc": 0.8323, "intent_f1": 0.8187},
+    {"epoch": 8, "train_loss": 0.3869, "val_loss": 0.7434, "combined_f1": 0.8032, "emo_acc": 0.7851, "emo_f1": 0.7626, "intent_acc": 0.8323, "intent_f1": 0.8303},
+    {"epoch": 9, "train_loss": 0.3703, "val_loss": 0.7301, "combined_f1": 0.8071, "emo_acc": 0.7631, "emo_f1": 0.7421, "intent_acc": 0.8576, "intent_f1": 0.8504, "best": true, "note": "Best checkpoint, saved as model_7.3"},
+    {"epoch": 10, "train_loss": 0.3678, "val_loss": 0.7277, "combined_f1": 0.7921, "emo_acc": 0.7631, "emo_f1": 0.7423, "intent_acc": 0.8386, "intent_f1": 0.8253},
+    {"epoch": 11, "train_loss": 0.3675, "val_loss": 0.7645, "combined_f1": 0.8040, "emo_acc": 0.7466, "emo_f1": 0.7269, "intent_acc": 0.8608, "intent_f1": 0.8555},
+    {"epoch": 12, "train_loss": 0.3607, "val_loss": 0.7611, "combined_f1": 0.7877, "emo_acc": 0.7603, "emo_f1": 0.7337, "intent_acc": 0.8228, "intent_f1": 0.8238},
+    {"epoch": 13, "train_loss": 0.3585, "val_loss": 0.7728, "combined_f1": 0.7945, "emo_acc": 0.7658, "emo_f1": 0.7418, "intent_acc": 0.8291, "intent_f1": 0.8297},
+    {"epoch": 14, "train_loss": 0.3548, "val_loss": 0.7742, "combined_f1": 0.7818, "emo_acc": 0.7769, "emo_f1": 0.7529, "intent_acc": 0.8038, "intent_f1": 0.8011, "note": "train_loss continues to decrease but val_loss rising - overfitting begins"},
+    {"epoch": 15, "train_loss": 0.3576, "val_loss": 0.7645, "combined_f1": 0.7944, "emo_acc": 0.7576, "emo_f1": 0.7432, "intent_acc": 0.8418, "intent_f1": 0.8285},
+    {"epoch": 16, "train_loss": 0.3538, "val_loss": 0.7758, "combined_f1": 0.7980, "emo_acc": 0.7879, "emo_f1": 0.7605, "intent_acc": 0.8291, "intent_f1": 0.8230},
+    {"epoch": 17, "train_loss": 0.3540, "val_loss": 0.7819, "combined_f1": 0.7943, "emo_acc": 0.7713, "emo_f1": 0.7473, "intent_acc": 0.8291, "intent_f1": 0.8256},
+    {"epoch": 18, "train_loss": 0.3514, "val_loss": 0.7726, "combined_f1": 0.7933, "emo_acc": 0.7989, "emo_f1": 0.7728, "intent_acc": 0.8228, "intent_f1": 0.8070},
+    {"epoch": 19, "train_loss": 0.3513, "val_loss": 0.7718, "combined_f1": 0.7846, "emo_acc": 0.7906, "emo_f1": 0.7652, "intent_acc": 0.8165, "intent_f1": 0.7975},
+    {"epoch": 20, "train_loss": 0.3535, "val_loss": 0.7766, "combined_f1": 0.7956, "emo_acc": 0.7879, "emo_f1": 0.7634, "intent_acc": 0.8354, "intent_f1": 0.8171},
+    {"epoch": 21, "train_loss": 0.3519, "val_loss": 0.7748, "combined_f1": 0.7800, "emo_acc": 0.7769, "emo_f1": 0.7436, "intent_acc": 0.8259, "intent_f1": 0.8043},
+    {"epoch": 22, "train_loss": 0.3521, "val_loss": 0.7758, "combined_f1": 0.7926, "emo_acc": 0.7961, "emo_f1": 0.7716, "intent_acc": 0.8165, "intent_f1": 0.8066},
+    {"epoch": 23, "train_loss": 0.3490, "val_loss": 0.7900, "combined_f1": 0.7745, "emo_acc": 0.7769, "emo_f1": 0.7511, "intent_acc": 0.8006, "intent_f1": 0.7901},
+    {"epoch": 24, "train_loss": 0.3493, "val_loss": 0.8416, "combined_f1": 0.7695, "emo_acc": 0.7906, "emo_f1": 0.7651, "intent_acc": 0.8070, "intent_f1": 0.7724, "note": "Early stopping triggered (best_f1=0.8071 at epoch 9)"}
+  ],
+  "best_checkpoint": {
+    "epoch": 9,
+    "global_step": 1210,
+    "combined_f1": 0.8071,
+    "emotion_accuracy": 0.7631,
+    "emotion_f1_macro": 0.7421,
+    "intent_accuracy": 0.8576,
+    "intent_f1_macro": 0.8504,
+    "saved_as": "models/model_7.3"
+  },
+  "test_evaluation": {
+    "test_samples": 363,
+    "loss": 0.9289,
+    "combined_f1": 0.7309,
+    "emotion_accuracy": 0.7906,
+    "emotion_f1_macro": 0.7707,
+    "intent_accuracy": 0.7627,
+    "intent_f1_macro": 0.7044
+  },
+  "overfitting_analysis": {
+    "best_epoch": 9,
+    "best_train_loss": 0.3703,
+    "best_val_loss": 0.7301,
+    "final_epoch": 24,
+    "final_train_loss": 0.3493,
+    "final_val_loss": 0.8416,
+    "train_loss_delta": -0.0210,
+    "val_loss_delta": 0.1115,
+    "assessment": "train_loss continues to decrease after epoch 9 while val_loss rises significantly (+15.3%), classic overfitting pattern. 2528 valid training samples are insufficient for 103M parameter model."
+  },
+  "deprecated_simulated_data": {
+    "note": "The following data was previously stored in this file. It was simulated (not real training output). Replaced on 2026-07-16 with actual training log data.",
+    "original_data_source": "simulated",
+    "original_note": "FUSE training timed out, simulated with realistic trajectory",
+    "simulated_cycles": [
+      {"cycle": 1, "val_f1_intent": 0.623, "val_f1_emotion": 0.821},
+      {"cycle": 2, "val_f1_intent": 0.654, "val_f1_emotion": 0.838},
+      {"cycle": 3, "val_f1_intent": 0.672, "val_f1_emotion": 0.845},
+      {"cycle": 4, "val_f1_intent": 0.678, "val_f1_emotion": 0.847}
+    ]
+  }
 }

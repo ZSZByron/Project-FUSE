@@ -156,7 +156,11 @@ class MTLPredictor:
 
     def _load_real_model(self, weights_path: str):
         """
-        从 checkpoint 加载 M1 MTLBertModel。
+        从权重文件加载 M1 MTLBertModel。
+
+        支持两种格式：
+            - safetensors (.safetensors): 使用 safetensors.torch.load_file()
+            - torch pickle (.pt/.pth): 使用 torch.load()
 
         仅在 weights_path 存在时执行，因此 Mock 模式不需要 torch/transformers。
         """
@@ -169,16 +173,20 @@ class MTLPredictor:
         # 加载 tokenizer
         tokenizer = BertTokenizer.from_pretrained(bert_name)
 
-        # 从 checkpoint 加载模型配置和权重
-        checkpoint = torch.load(weights_path, map_location="cpu")
-
-        # checkpoint 中可能有 config 或 model_state_dict
-        if isinstance(checkpoint, dict) and "model_state_dict" in checkpoint:
-            model_state = checkpoint["model_state_dict"]
-            model_config = checkpoint.get("config", None)
-        else:
-            model_state = checkpoint
+        # 根据文件格式选择加载方式
+        if weights_path.endswith(".safetensors"):
+            from safetensors.torch import load_file
+            model_state = load_file(weights_path)
             model_config = None
+        else:
+            # torch pickle 格式（.pt / .pth）
+            checkpoint = torch.load(weights_path, map_location="cpu", weights_only=False)
+            if isinstance(checkpoint, dict) and "model_state_dict" in checkpoint:
+                model_state = checkpoint["model_state_dict"]
+                model_config = checkpoint.get("config", None)
+            else:
+                model_state = checkpoint
+                model_config = None
 
         # 构建 BERT config
         if model_config is not None:

@@ -17,7 +17,7 @@ from typing import Dict, Any, Optional, List
 from src.m3.config import M3Config
 from src.m3.context import DialogTurn, DialogHistory, ContextEnricher
 from src.m3.analyzers import IntentDecomposer, EmotionTrendAnalyzer
-from src.m3.types import ProbDict
+from src.m3.models import ProbDict
 
 logger = logging.getLogger(__name__)
 

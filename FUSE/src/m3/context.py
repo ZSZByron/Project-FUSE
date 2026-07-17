@@ -7,7 +7,7 @@ Also provides ContextEnricher for enriching prob_dict with context information.
 """
 from dataclasses import dataclass
 from typing import List, Optional, Dict, Union, Any
-from src.m3.types import ProbDict
+from src.m3.models import ProbDict
 from src.m3.config import M3Config
 from src.m3.trend import detect_emotion_trend
 

@@ -11,7 +11,7 @@ from openai import AsyncOpenAI
 from dotenv import load_dotenv
 
 from src.m3.config import M3Config
-from src.m3.types import ProbDict
+from src.m3.models import ProbDict
 
 # Load environment variables
 load_dotenv()

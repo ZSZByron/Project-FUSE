@@ -1,0 +1,138 @@
+2026-07-02 23:58:51,927 - INFO - Creating model: bert-base-chinese
+2026-07-02 23:58:52,810 - INFO - HTTP Request: HEAD https://hf-mirror.com/bert-base-chinese/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-07-02 23:58:53,214 - INFO - HTTP Request: HEAD https://hf-mirror.com/bert-base-chinese/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-07-02 23:58:54,073 - INFO - HTTP Request: HEAD https://hf-mirror.com/bert-base-chinese/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-02 23:58:54,921 - INFO - HTTP Request: GET https://hf-mirror.com/api/models/bert-base-chinese/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-07-02 23:58:55,078 - INFO - HTTP Request: GET https://hf-mirror.com/api/models/google-bert/bert-base-chinese/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-02 23:58:55,697 - INFO - HTTP Request: GET https://hf-mirror.com/api/models/bert-base-chinese/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-07-02 23:58:55,835 - INFO - HTTP Request: GET https://hf-mirror.com/api/models/google-bert/bert-base-chinese/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-02 23:58:55,874 - INFO - Loading datasets...
+2026-07-02 23:58:55,892 - INFO - Computing class weights...
+2026-07-02 23:58:55,893 - INFO - Emotion distribution: {0: 507, 1: 988, 2: 1404}
+2026-07-02 23:58:55,893 - INFO - Intent distribution: {0: 973, 1: 980, 2: 342, 3: 233}
+2026-07-02 23:58:55,893 - INFO - Emotion weight tensor: [1.1399999856948853, 1.340000033378601, 1.0]
+2026-07-02 23:58:55,893 - INFO - Intent weight tensor: [1.0, 1.190000057220459, 2.109999895095825, 1.809999942779541]
+2026-07-02 23:58:55,896 - INFO - Total samples with valid weights: 2528
+2026-07-02 23:58:55,900 - INFO - Optimizer: adamw
+2026-07-02 23:58:55,900 - INFO - Scheduler: linear
+2026-07-02 23:58:55,900 - INFO - Warmup steps: 432
+2026-07-02 23:58:55,900 - INFO - Total training steps: 7692
+2026-07-02 23:58:55,902 - INFO - Training samples: 2899
+2026-07-02 23:58:55,902 - INFO - Validation samples: 363
+2026-07-02 23:58:55,902 - INFO - Test samples: 363
+2026-07-02 23:58:55,903 - INFO - Model parameters: 103,454,215
+2026-07-02 23:58:55,903 - INFO - Model device: cuda
+2026-07-02 23:58:55,903 - INFO - FP16 enabled: True
+2026-07-02 23:58:55,903 - INFO - Emotion weights: {0: 1.14, 1: 1.34, 2: 1.0}
+2026-07-02 23:58:55,903 - INFO - Intent weights: {0: 1.0, 1: 1.19, 2: 2.11, 3: 1.81}
+2026-07-02 23:58:55,903 - INFO - ================================================================================
+2026-07-02 23:58:55,903 - INFO - Starting training
+2026-07-02 23:58:55,903 - INFO - Loss weights: emotion=0.4, intent=0.6
+2026-07-02 23:58:55,903 - INFO - Early stopping: patience=15, min_delta=0.0005
+2026-07-02 23:58:55,904 - INFO - Checkpoint selection: combined F1 (0.4*emo_f1 + 0.6*intent_f1)
+2026-07-02 23:58:55,904 - INFO - ================================================================================
+2026-07-02 23:59:16,451 - INFO - Epoch 0 done | train_loss=1.2383 | emo_loss=1.0565 | intent_loss=1.3596
+2026-07-02 23:59:16,451 - INFO - Evaluating epoch 0...
+2026-07-02 23:59:17,274 - INFO - Val | loss=1.0718 | combined_f1=0.3581 | emo_acc=0.5620 | emo_f1=0.4099 | intent_acc=0.4810 | intent_f1=0.3235
+2026-07-02 23:59:18,552 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-02 23:59:18,552 - INFO - NEW BEST combined_f1=0.3581 | checkpoint saved
+2026-07-02 23:59:37,156 - INFO - Epoch 1 done | train_loss=1.0095 | emo_loss=0.9283 | intent_loss=1.0636
+2026-07-02 23:59:37,156 - INFO - Evaluating epoch 1...
+2026-07-02 23:59:37,780 - INFO - Val | loss=0.8427 | combined_f1=0.6938 | emo_acc=0.6612 | emo_f1=0.6513 | intent_acc=0.7373 | intent_f1=0.7221
+2026-07-02 23:59:39,021 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-02 23:59:39,021 - INFO - NEW BEST combined_f1=0.6938 | checkpoint saved
+2026-07-02 23:59:57,773 - INFO - Epoch 2 done | train_loss=0.7631 | emo_loss=0.7914 | intent_loss=0.7443
+2026-07-02 23:59:57,773 - INFO - Evaluating epoch 2...
+2026-07-02 23:59:58,399 - INFO - Val | loss=0.7498 | combined_f1=0.7409 | emo_acc=0.7355 | emo_f1=0.6877 | intent_acc=0.7785 | intent_f1=0.7764
+2026-07-02 23:59:59,637 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-02 23:59:59,637 - INFO - NEW BEST combined_f1=0.7409 | checkpoint saved
+2026-07-03 00:00:18,248 - INFO - Epoch 3 done | train_loss=0.6359 | emo_loss=0.6683 | intent_loss=0.6143
+2026-07-03 00:00:18,248 - INFO - Evaluating epoch 3...
+2026-07-03 00:00:18,881 - INFO - Val | loss=0.6804 | combined_f1=0.7740 | emo_acc=0.7493 | emo_f1=0.7126 | intent_acc=0.8165 | intent_f1=0.8149
+2026-07-03 00:00:20,123 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-03 00:00:20,123 - INFO - NEW BEST combined_f1=0.7740 | checkpoint saved
+2026-07-03 00:00:38,892 - INFO - Epoch 4 done | train_loss=0.5229 | emo_loss=0.5380 | intent_loss=0.5128
+2026-07-03 00:00:38,892 - INFO - Evaluating epoch 4...
+2026-07-03 00:00:39,524 - INFO - Val | loss=0.8102 | combined_f1=0.7408 | emo_acc=0.7080 | emo_f1=0.6884 | intent_acc=0.7785 | intent_f1=0.7758
+2026-07-03 00:00:40,667 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\checkpoint-epoch-4
+2026-07-03 00:00:59,364 - INFO - Epoch 5 done | train_loss=0.4650 | emo_loss=0.4700 | intent_loss=0.4616
+2026-07-03 00:00:59,364 - INFO - Evaluating epoch 5...
+2026-07-03 00:00:59,993 - INFO - Val | loss=0.7927 | combined_f1=0.7631 | emo_acc=0.7631 | emo_f1=0.7372 | intent_acc=0.8133 | intent_f1=0.7804
+2026-07-03 00:01:18,647 - INFO - Epoch 6 done | train_loss=0.4301 | emo_loss=0.4110 | intent_loss=0.4428
+2026-07-03 00:01:18,647 - INFO - Evaluating epoch 6...
+2026-07-03 00:01:19,274 - INFO - Val | loss=0.7739 | combined_f1=0.7758 | emo_acc=0.7493 | emo_f1=0.7297 | intent_acc=0.8165 | intent_f1=0.8066
+2026-07-03 00:01:20,539 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-03 00:01:20,540 - INFO - NEW BEST combined_f1=0.7758 | checkpoint saved
+2026-07-03 00:01:39,253 - INFO - Epoch 7 done | train_loss=0.4015 | emo_loss=0.3736 | intent_loss=0.4201
+2026-07-03 00:01:39,253 - INFO - Evaluating epoch 7...
+2026-07-03 00:01:39,880 - INFO - Val | loss=0.7556 | combined_f1=0.7853 | emo_acc=0.7631 | emo_f1=0.7353 | intent_acc=0.8323 | intent_f1=0.8187
+2026-07-03 00:01:41,113 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-03 00:01:41,113 - INFO - NEW BEST combined_f1=0.7853 | checkpoint saved
+2026-07-03 00:01:59,895 - INFO - Epoch 8 done | train_loss=0.3869 | emo_loss=0.3474 | intent_loss=0.4132
+2026-07-03 00:01:59,895 - INFO - Evaluating epoch 8...
+2026-07-03 00:02:00,521 - INFO - Val | loss=0.7434 | combined_f1=0.8032 | emo_acc=0.7851 | emo_f1=0.7626 | intent_acc=0.8323 | intent_f1=0.8303
+2026-07-03 00:02:01,755 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-03 00:02:01,756 - INFO - NEW BEST combined_f1=0.8032 | checkpoint saved
+2026-07-03 00:02:20,523 - INFO - Epoch 9 done | train_loss=0.3703 | emo_loss=0.3229 | intent_loss=0.4019
+2026-07-03 00:02:20,523 - INFO - Evaluating epoch 9...
+2026-07-03 00:02:21,152 - INFO - Val | loss=0.7301 | combined_f1=0.8071 | emo_acc=0.7631 | emo_f1=0.7421 | intent_acc=0.8576 | intent_f1=0.8504
+2026-07-03 00:02:22,408 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\best_model
+2026-07-03 00:02:22,408 - INFO - NEW BEST combined_f1=0.8071 | checkpoint saved
+2026-07-03 00:02:23,529 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\checkpoint-epoch-9
+2026-07-03 00:02:42,299 - INFO - Epoch 10 done | train_loss=0.3678 | emo_loss=0.3211 | intent_loss=0.3989
+2026-07-03 00:02:42,299 - INFO - Evaluating epoch 10...
+2026-07-03 00:02:42,940 - INFO - Val | loss=0.7277 | combined_f1=0.7921 | emo_acc=0.7631 | emo_f1=0.7423 | intent_acc=0.8386 | intent_f1=0.8253
+2026-07-03 00:03:01,642 - INFO - Epoch 11 done | train_loss=0.3675 | emo_loss=0.3233 | intent_loss=0.3970
+2026-07-03 00:03:01,643 - INFO - Evaluating epoch 11...
+2026-07-03 00:03:02,272 - INFO - Val | loss=0.7645 | combined_f1=0.8040 | emo_acc=0.7466 | emo_f1=0.7269 | intent_acc=0.8608 | intent_f1=0.8555
+2026-07-03 00:03:21,068 - INFO - Epoch 12 done | train_loss=0.3607 | emo_loss=0.3152 | intent_loss=0.3910
+2026-07-03 00:03:21,068 - INFO - Evaluating epoch 12...
+2026-07-03 00:03:21,696 - INFO - Val | loss=0.7611 | combined_f1=0.7877 | emo_acc=0.7603 | emo_f1=0.7337 | intent_acc=0.8228 | intent_f1=0.8238
+2026-07-03 00:03:40,493 - INFO - Epoch 13 done | train_loss=0.3585 | emo_loss=0.3032 | intent_loss=0.3954
+2026-07-03 00:03:40,493 - INFO - Evaluating epoch 13...
+2026-07-03 00:03:41,123 - INFO - Val | loss=0.7728 | combined_f1=0.7945 | emo_acc=0.7658 | emo_f1=0.7418 | intent_acc=0.8291 | intent_f1=0.8297
+2026-07-03 00:03:59,861 - INFO - Epoch 14 done | train_loss=0.3548 | emo_loss=0.3026 | intent_loss=0.3896
+2026-07-03 00:03:59,861 - INFO - Evaluating epoch 14...
+2026-07-03 00:04:00,489 - INFO - Val | loss=0.7742 | combined_f1=0.7818 | emo_acc=0.7769 | emo_f1=0.7529 | intent_acc=0.8038 | intent_f1=0.8011
+2026-07-03 00:04:01,645 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\checkpoint-epoch-14
+2026-07-03 00:04:20,399 - INFO - Epoch 15 done | train_loss=0.3576 | emo_loss=0.3050 | intent_loss=0.3926
+2026-07-03 00:04:20,399 - INFO - Evaluating epoch 15...
+2026-07-03 00:04:21,032 - INFO - Val | loss=0.7645 | combined_f1=0.7944 | emo_acc=0.7576 | emo_f1=0.7432 | intent_acc=0.8418 | intent_f1=0.8285
+2026-07-03 00:04:39,839 - INFO - Epoch 16 done | train_loss=0.3538 | emo_loss=0.3044 | intent_loss=0.3867
+2026-07-03 00:04:39,839 - INFO - Evaluating epoch 16...
+2026-07-03 00:04:40,467 - INFO - Val | loss=0.7758 | combined_f1=0.7980 | emo_acc=0.7879 | emo_f1=0.7605 | intent_acc=0.8291 | intent_f1=0.8230
+2026-07-03 00:04:59,288 - INFO - Epoch 17 done | train_loss=0.3540 | emo_loss=0.3002 | intent_loss=0.3898
+2026-07-03 00:04:59,288 - INFO - Evaluating epoch 17...
+2026-07-03 00:04:59,921 - INFO - Val | loss=0.7819 | combined_f1=0.7943 | emo_acc=0.7713 | emo_f1=0.7473 | intent_acc=0.8291 | intent_f1=0.8256
+2026-07-03 00:05:18,700 - INFO - Epoch 18 done | train_loss=0.3514 | emo_loss=0.2998 | intent_loss=0.3857
+2026-07-03 00:05:18,700 - INFO - Evaluating epoch 18...
+2026-07-03 00:05:19,344 - INFO - Val | loss=0.7726 | combined_f1=0.7933 | emo_acc=0.7989 | emo_f1=0.7728 | intent_acc=0.8228 | intent_f1=0.8070
+2026-07-03 00:05:38,191 - INFO - Epoch 19 done | train_loss=0.3513 | emo_loss=0.2941 | intent_loss=0.3894
+2026-07-03 00:05:38,191 - INFO - Evaluating epoch 19...
+2026-07-03 00:05:38,820 - INFO - Val | loss=0.7718 | combined_f1=0.7846 | emo_acc=0.7906 | emo_f1=0.7652 | intent_acc=0.8165 | intent_f1=0.7975
+2026-07-03 00:05:39,979 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\checkpoint-epoch-19
+2026-07-03 00:05:58,744 - INFO - Epoch 20 done | train_loss=0.3535 | emo_loss=0.2990 | intent_loss=0.3899
+2026-07-03 00:05:58,744 - INFO - Evaluating epoch 20...
+2026-07-03 00:05:59,370 - INFO - Val | loss=0.7766 | combined_f1=0.7956 | emo_acc=0.7879 | emo_f1=0.7634 | intent_acc=0.8354 | intent_f1=0.8171
+2026-07-03 00:06:18,176 - INFO - Epoch 21 done | train_loss=0.3519 | emo_loss=0.2967 | intent_loss=0.3887
+2026-07-03 00:06:18,177 - INFO - Evaluating epoch 21...
+2026-07-03 00:06:18,807 - INFO - Val | loss=0.7748 | combined_f1=0.7800 | emo_acc=0.7769 | emo_f1=0.7436 | intent_acc=0.8259 | intent_f1=0.8043
+2026-07-03 00:06:37,690 - INFO - Epoch 22 done | train_loss=0.3521 | emo_loss=0.2986 | intent_loss=0.3879
+2026-07-03 00:06:37,690 - INFO - Evaluating epoch 22...
+2026-07-03 00:06:38,321 - INFO - Val | loss=0.7758 | combined_f1=0.7926 | emo_acc=0.7961 | emo_f1=0.7716 | intent_acc=0.8165 | intent_f1=0.8066
+2026-07-03 00:06:57,090 - INFO - Epoch 23 done | train_loss=0.3490 | emo_loss=0.2953 | intent_loss=0.3848
+2026-07-03 00:06:57,090 - INFO - Evaluating epoch 23...
+2026-07-03 00:06:57,720 - INFO - Val | loss=0.7900 | combined_f1=0.7745 | emo_acc=0.7769 | emo_f1=0.7511 | intent_acc=0.8006 | intent_f1=0.7901
+2026-07-03 00:07:16,444 - INFO - Epoch 24 done | train_loss=0.3493 | emo_loss=0.2927 | intent_loss=0.3870
+2026-07-03 00:07:16,444 - INFO - Evaluating epoch 24...
+2026-07-03 00:07:17,072 - INFO - Val | loss=0.8416 | combined_f1=0.7695 | emo_acc=0.7906 | emo_f1=0.7651 | intent_acc=0.8070 | intent_f1=0.7724
+2026-07-03 00:07:17,072 - INFO - Early stopping triggered at epoch 24 (best_f1=0.8071)
+2026-07-03 00:07:18,197 - INFO - Checkpoint saved: H:\AI chat\FUSE\src\m1\training_v6.2_20260702_234831\checkpoints\final_model
+2026-07-03 00:07:18,197 - INFO - 
+Final evaluation on test set...
+2026-07-03 00:07:18,836 - INFO - Test | loss=0.9289 | combined_f1=0.7309 | emo_acc=0.7906 | emo_f1=0.7707 | intent_acc=0.7627 | intent_f1=0.7044
+2026-07-03 00:07:18,837 - INFO - 
+================================================================================
+2026-07-03 00:07:18,837 - INFO - Training completed!
+2026-07-03 00:07:18,837 - INFO - Best combined_f1: 0.8071
+2026-07-03 00:07:18,837 - INFO - ================================================================================

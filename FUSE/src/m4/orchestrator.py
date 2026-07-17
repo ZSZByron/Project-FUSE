@@ -28,7 +28,7 @@ from src.m4.session_manager import SessionManager
 
 from src.m3.config import M3Config
 from src.m3.pipeline import CognitivePipeline
-from src.m3.types import ProbDict
+from src.m3.models import ProbDict
 
 from src.m2.state_matcher import StateMatcher
 from src.m2.rule_engine import RuleEngine

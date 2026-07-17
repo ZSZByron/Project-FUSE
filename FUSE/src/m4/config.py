@@ -89,7 +89,9 @@ class M4Config:
             return cls()
 
         # Resolve relative paths against FUSE/ root directory
-        config_dir = Path(yaml_path).parent.parent  # FUSE/
+        # yaml_path = "src/shared/m4_config.yaml"
+        # .parent → "src/shared" → .parent → "src" → .parent → "FUSE/"
+        config_dir = Path(yaml_path).resolve().parent.parent.parent  # FUSE/
 
         def resolve(key: str, default: str) -> str:
             relative = data.get(key, default)

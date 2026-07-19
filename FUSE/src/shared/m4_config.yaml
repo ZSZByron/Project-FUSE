@@ -1,0 +1,46 @@
+# M4 Configuration
+# Response Orchestration Layer
+
+# Model mode
+#   true  = Mock 模式（基于关键词的概率模拟，无需权重，开箱即用）
+#   false = Real 模式（需 model_weights_path 指向真实 BERT 权重）
+# Demo 分支默认 Mock，便于面试官无障碍演示
+mock_mode: true
+
+# Pipeline settings
+pipeline_timeout: 45.0
+
+# LLM settings
+llm_timeout: 10.0
+llm_max_retries: 3
+llm_model: "glm-4-flash"
+llm_fallback_model: "glm-4-air"
+
+# Circuit breaker
+circuit_breaker_threshold: 5
+circuit_breaker_reset_timeout: 60
+
+# Session management
+session_ttl: 1800
+max_sessions: 1000
+
+# API settings
+api_host: "127.0.0.1"
+api_port: 8000
+gradio_port: 7860
+uvicorn_workers: 1
+
+# API authentication
+api_key: ""
+m4_api_key_env: "M4_API_KEY"
+
+# File paths (relative to FUSE/ root)
+label_maps_path: "src/shared/label_maps.json"
+rules_path: "src/shared/rules.yaml"
+cognitive_config_path: "src/shared/cognitive_config.yaml"
+banned_keywords_path: "src/shared/banned_keywords.yaml"
+# Mock 模式下不需要权重；如需切回 Real 模式，请填入权重路径
+model_weights_path: ""
+
+# M3 config
+window_size: 10

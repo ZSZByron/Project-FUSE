@@ -1,0 +1,36 @@
+# ============================================================
+# FUSE Demo 分支 — Docker 构建排除清单
+# 目标：让镜像只含运行时必需的源码 + 配置
+# ============================================================
+
+# --- Python 缓存 ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# --- 虚拟环境 ---
+venv/
+.venv/
+env/
+.env/
+
+# --- IDE ---
+.idea/
+.vscode/
+
+# --- Git ---
+.git/
+.gitignore
+
+# --- 文档（README 与 ARCHITECTURE 在仓库根，不在 FUSE/ 下）---
+*.md
+*.log
+
+# --- 操作系统 ---
+*.tmp
+.DS_Store
+Thumbs.db
+*.ps1

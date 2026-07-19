@@ -1,0 +1,48 @@
+# ============================================================
+# FUSE 一键部署 — docker-compose（Demo 分支轻量版）
+# ------------------------------------------------------------
+# 使用方式：
+#   1. （可选）cp .env.example .env 并填入真实 API Key
+#      未配置 .env 时也能启动（Mock 模式 + LLM 降级）
+#   2. docker compose up -d --build
+#   3. 浏览器访问：
+#        User UI:  http://localhost:7860
+#        Admin UI: http://localhost:7861
+#        API:      http://localhost:8000/health
+# ============================================================
+
+services:
+  fuse:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: fuse-demo:latest
+    container_name: fuse-demo
+    restart: unless-stopped
+
+    # 注入 .env（可选；不存在时跳过，使用环境默认值）
+    # 如需启用 LLM 真实调用，请创建 .env 并填入 ZHIPU_API_KEY
+    env_file:
+      - path: .env
+        required: false
+
+    environment:
+      # 容器内绑定 0.0.0.0 才能被外部访问
+      SERVER_NAME: "0.0.0.0"
+
+    ports:
+      # HOST:CONTAINER
+      - "8000:8000"    # API
+      - "7860:7860"    # User UI
+      - "7861:7861"    # Admin UI
+
+    # 健康检查由 Dockerfile 内 HEALTHCHECK 提供
+    deploy:
+      resources:
+        limits:
+          memory: 2G    # Mock 模式 + 3 进程 ≈ 1.2GB，留余量
+
+# 注：Demo 模式无外部数据卷需求（会话为内存态）
+# 如需持久化 logs，可取消注释：
+#   volumes:
+#     - ./logs:/app/FUSE/logs

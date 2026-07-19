@@ -1,0 +1,46 @@
+# ============================================================
+# FUSE 一键部署 — docker-compose
+# ------------------------------------------------------------
+# 使用方式：
+#   1. cp .env.example .env   并填入真实 API Key
+#   2. docker compose up -d --build
+#   3. 浏览器访问：
+#        User UI:  http://localhost:7860
+#        Admin UI: http://localhost:7861
+#        API:      http://localhost:8000/health
+# ============================================================
+
+services:
+  fuse:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: fuse-sentiment:latest
+    container_name: fuse
+    restart: unless-stopped
+
+    # 注入 .env（含 ZHIPU_API_KEY / DEEPSEEK_API_KEY）
+    env_file:
+      - .env
+
+    environment:
+      # 容器内绑定 0.0.0.0 才能被外部访问
+      SERVER_NAME: "0.0.0.0"
+
+    ports:
+      # HOST:CONTAINER
+      - "8000:8000"    # API
+      - "7860:7860"    # User UI
+      - "7861:7861"    # Admin UI
+
+    # 健康检查由 Dockerfile 内 HEALTHCHECK 提供
+    # 此处仅做资源约束（可选）
+    deploy:
+      resources:
+        limits:
+          memory: 4G    # BERT + 3 进程 ≈ 2.5GB，留余量
+
+# 注：本项目无外部数据卷需求（模型已 COPY 进镜像、会话为内存态）
+# 若需持久化 logs，可添加：
+#   volumes:
+#     - ./logs:/app/FUSE/logs

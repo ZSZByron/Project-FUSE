@@ -282,14 +282,59 @@ DEEPSEEK_API_KEY=your_key
 
 ### 启动
 
+#### 方式一：本地启动（PowerShell）
+
 ```bash
-# 一键启动 3 个服务
-pwsh start_demo.ps1
+# 一键启动 3 个服务（API + User UI + Admin UI）
+pwsh FUSE/start_demo.ps1
 
 # API:   http://127.0.0.1:8000/health
 # User:  http://127.0.0.1:7860
 # Admin: http://127.0.0.1:7861
 ```
+
+#### 方式二：Docker 一键部署（推荐用于演示 / 评审）
+
+> 镜像内含 BERT 微调权重，无需联网下模型；只需提供 `.env` 即可启动。
+
+```bash
+# 1. 配置 API Key
+cp .env.example .env
+#   编辑 .env 填入 ZHIPU_API_KEY / DEEPSEEK_API_KEY
+
+# 2. 构建并后台启动
+docker compose up -d --build
+
+# 3. 访问（默认绑定 localhost）
+#   User UI:  http://localhost:7860
+#   Admin UI: http://localhost:7861
+#   API:      http://localhost:8000/health
+
+# 4. 停止 / 查看日志
+docker compose down
+docker compose logs -f fuse
+```
+
+**部署文件清单**：
+
+| 文件 | 作用 |
+|------|------|
+| `Dockerfile` | 镜像构建（python:3.10-slim + 模型权重 COPY） |
+| `docker-compose.yml` | 端口映射 + .env 注入 + 健康检查 |
+| `FUSE/entrypoint.sh` | 同容器内启动 3 个服务 |
+| `FUSE/requirements.txt` | 运行时依赖 |
+| `FUSE/.dockerignore` | 排除训练数据 / 缓存 |
+
+**环境变量**：
+
+| 变量 | 默认值 | 说明 |
+|------|--------|------|
+| `SERVER_NAME` | `0.0.0.0`（容器）/ `127.0.0.1`（本地） | 服务绑定地址 |
+| `API_PORT` | `8000` | FastAPI 端口 |
+| `USER_UI_PORT` | `7860` | User UI 端口 |
+| `ADMIN_UI_PORT` | `7861` | Admin UI 端口 |
+| `ZHIPU_API_KEY` | — | 智谱 GLM API Key（必填） |
+| `M4_API_KEY` | 空（开发模式跳过鉴权） | API 鉴权 Key |
 
 ### 训练
 
@@ -357,6 +402,42 @@ LLM 标注的细粒度准确率约 48%，直接训练引入过多噪声。粗粒
 | `docs/CLASS_WEIGHT_AND_GPU_OPTIMIZATION_GUIDE.md` | 类别不平衡与 GPU 优化指南（865 行） |
 | `docs/final_distribution.md` | 最终数据分布报告 |
 | `AGENTS.md` | 项目知识库（API 管理 / 标签体系 / 训练参数） |
+| **`ARCHITECTURE_DATAFLOW_ALGORITHMS.md`** | **全链路架构图与数据流摘要（自包含，5 分钟可读完）** |
+
+---
+
+## 代码阅读指南（面试官 / 评审专用）
+
+> 如果您只有 5 分钟，建议优先阅读以下 3 个文件（按推荐顺序）：
+
+### 1. `ARCHITECTURE_DATAFLOW_ALGORITHMS.md`（5 分钟速览）
+
+自包含的架构摘要，包含：
+- 全链路数据流图（5 个 Stage）
+- 三个核心模块定位
+- 核心算法决策（Why，不是 How）
+- 性能指标 + 安全工程 + 部署方式
+
+**只读这一个文件，就能完整理解系统设计。**
+
+### 2. `FUSE/src/m4/orchestrator.py`（核心编排逻辑）
+
+`PipelineOrchestrator.analyze()` 方法是整个系统的中枢——
+按 Stage 0 → 4 顺序调起宪法防御、感知、认知、路由、响应五层，
+自带超时降级、归一化、耗时记录。
+
+### 3. `FUSE/src/shared/label_maps.json` + `FUSE/src/shared/rules.yaml`（15 状态契约）
+
+系统的"宪法"：5 意图 × 3 情感 = 15 个联合状态，每个状态绑定差异化的客服策略。
+`rules.yaml` 是路由层 Stage 3 的决策表。
+
+### 时间预算对照
+
+| 时间 | 推荐阅读顺序 |
+|------|-------------|
+| 5 分钟 | ① 架构摘要 |
+| 15 分钟 | ① → ② 编排逻辑 → ③ 契约 |
+| 30 分钟+ | 上面 + `state_matcher.py`（路由） + `intent_decomposer.py`（LLM 调用范例） |
 
 ---
 

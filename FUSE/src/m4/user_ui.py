@@ -173,4 +173,7 @@ def create_user_ui() -> gr.Blocks:
 
 if __name__ == "__main__":
     demo = create_user_ui()
-    demo.launch(server_port=7860, server_name="127.0.0.1")
+    demo.launch(
+        server_port=int(os.getenv("USER_UI_PORT", "7860")),
+        server_name=os.getenv("SERVER_NAME", "127.0.0.1"),
+    )

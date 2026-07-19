@@ -1,0 +1,54 @@
+# ============================================================
+# FUSE Docker 构建排除清单
+# 目标：让镜像只含运行时必需的代码 + 模型，不含数据集/缓存/训练产物
+# ============================================================
+
+# --- Python 缓存 ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# --- 虚拟环境 ---
+venv/
+.venv/
+env/
+.env/
+
+# --- IDE ---
+.idea/
+.vscode/
+
+# --- Git ---
+.git/
+.gitignore
+
+# --- 训练相关（不进运行镜像）---
+4类掩码/data/
+4类掩码/runs/
+data/
+docs/training_*.log
+
+# --- 数据集原始文件（仅推理不需要）---
+*.csv
+*.xlsx
+*.parquet
+data/**/*.jsonl
+
+# --- 测试 / 归档 ---
+tests/
+_archive/
+scripts/  # 数据管线脚本，推理不需要
+
+# --- 操作系统无关 ---
+*.ps1
+*.md
+!ARCHITECTURE_DATAFLOW_ALGORITHMS.md
+
+# --- 临时 / 大文件 ---
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
